@@ -1,0 +1,76 @@
+● **Giới thiệu**
+
+Xin chân thành cảm ơn bạn đã mua trò chơi **「Aphrodisiac Apartment」**.
+
+Nếu gặp bất kỳ lỗi hoặc sự cố nào trong quá trình chơi, chúng tôi thành thật xin lỗi vì sự bất tiện này. Vui lòng gửi báo cáo lỗi tại trang Ci-en chính thức của nhóm phát triển:
+
+https://ci-en.dlsite.com/creator/26024
+
+※ Dữ liệu lưu từ phiên bản dùng thử không thể chuyển sang phiên bản đầy đủ.
+
+Nghiêm cấm mọi hành vi sao chép, phát tán hoặc phân phối trái phép nội dung trò chơi.
+
+---
+
+● **Đội ngũ thực hiện**
+
+**Minh họa**
+
+・Thiết kế nhân vật gốc  
+Sozai POMPACK
+
+・Vẽ nét  
+Inari  
+nasai
+
+・Tô màu  
+Inari  
+Ma^~a
+
+**Tư liệu vẽ nét** (sử dụng trong một số hình minh họa)  
+Sozai WIZPACK
+
+**Tư liệu đồ họa**  
+Krachware
+
+**Tư liệu phông nền**  
+Minikuru  
+Haikei Sozaiyasan  
+Yasuda Gahou Illustration Production Co., Ltd.
+
+**Tư liệu bản đồ**
+
+Sample Map Plus MZ Edition - HanapapaStudio  
+(Trang web: https://tetsu0910a.wixsite.com/hanapapastudio)
+
+Modern Japanese City Tileset (C) Grayfax software
+
+KR Modern Town Tiles - Interior (C) Kokoro reflections
+
+RPG Maker MV/MZ Map Chip / Tileset 5 "Student Dormitory / Japanese House / Modern / Indoor / Interior / Inside House" (Nunoshise.)
+
+**Nhạc nền và hiệu ứng âm thanh (BGM & SE)**  
+Kou no Oto  
+MaouDamashii  
+M-ART
+
+**Tư liệu giọng nói**  
+Pink Gate  
+Pincree
+
+**Sản xuất**  
+Deta, Mita, Katta.
+
+---
+
+● **Thông tin khác**
+
+■ **Lưu ý**
+
+・Trò chơi này chỉ dành cho người trưởng thành. Nghiêm cấm người dưới 18 tuổi sử dụng.
+
+・Nghiêm cấm sao chép hoặc phát tán toàn bộ hay một phần nội dung trò chơi dưới mọi hình thức, bao gồm việc đăng tải hoặc tải xuống hình ảnh trái phép.
+
+■ **Tuyên bố miễn trừ trách nhiệm**
+
+・Nhà phát triển không chịu bất kỳ trách nhiệm nào đối với những thiệt hại, tranh chấp hoặc sự cố phát sinh trong quá trình sử dụng trò chơi này.

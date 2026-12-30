@@ -1,0 +1,6 @@
+# GameUpdate patch source for Aphrodisiac Apartment
+forge=gitlab
+host=gitgud.io
+username=Linandino
+repo=aphrodisiac-apartments
+branch=main
