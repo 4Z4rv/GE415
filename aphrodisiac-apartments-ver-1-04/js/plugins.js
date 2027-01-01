@@ -276,4 +276,9 @@ var $plugins = [{
   "status": true,
   "description": "Translation update warning",
   "parameters": {}
+}, {
+  "name": "Cheat",
+  "status": true,
+  "description": "Cheat menu",
+  "parameters": {}
 }];
