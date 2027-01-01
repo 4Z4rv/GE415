@@ -1,0 +1,390 @@
+
+CG19.png
+size: 4087,3868
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b_困り
+  rotate: false
+  xy: 1328, 3673
+  size: 566, 193
+  orig: 2562, 1442
+  offset: 764, 1009
+  index: -1
+b_怒り
+  rotate: false
+  xy: 1896, 3666
+  size: 578, 200
+  orig: 2562, 1442
+  offset: 799, 1071
+  index: -1
+b_通常
+  rotate: false
+  xy: 2476, 3644
+  size: 606, 222
+  orig: 2562, 1442
+  offset: 753, 1010
+  index: -1
+b_驚き
+  rotate: false
+  xy: 3084, 3600
+  size: 610, 266
+  orig: 2562, 1442
+  offset: 746, 997
+  index: -1
+e_アヘ
+  rotate: false
+  xy: 2, 3865
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+m_アヘ
+  rotate: false
+  xy: 2, 3865
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+m_通常
+  rotate: false
+  xy: 2, 3865
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+p01b
+  rotate: false
+  xy: 2, 3865
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+p03b
+  rotate: false
+  xy: 2, 3865
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+p05b
+  rotate: false
+  xy: 2, 3865
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+p06b
+  rotate: false
+  xy: 2, 3865
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+p07b
+  rotate: false
+  xy: 2, 3865
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+p09
+  rotate: false
+  xy: 2, 3865
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+p09b
+  rotate: false
+  xy: 2, 3865
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+p10
+  rotate: false
+  xy: 2, 3865
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+p10b
+  rotate: false
+  xy: 2, 3865
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+p11
+  rotate: false
+  xy: 2, 3865
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+p11b
+  rotate: false
+  xy: 2, 3865
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+p12
+  rotate: false
+  xy: 2, 3865
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+p12b
+  rotate: false
+  xy: 2, 3865
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+p13
+  rotate: false
+  xy: 2, 3865
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+p13b
+  rotate: false
+  xy: 2, 3865
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+p14
+  rotate: false
+  xy: 2, 3865
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+p14b
+  rotate: false
+  xy: 2, 3865
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+p15
+  rotate: false
+  xy: 2, 3865
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+p15b
+  rotate: false
+  xy: 2, 3865
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+e_細め
+  rotate: false
+  xy: 1365, 3356
+  size: 705, 308
+  orig: 2562, 1442
+  offset: 683, 778
+  index: -1
+e_通常
+  rotate: false
+  xy: 2072, 3277
+  size: 728, 365
+  orig: 2562, 1442
+  offset: 672, 763
+  index: -1
+e_閉じ_への字
+  rotate: false
+  xy: 675, 3372
+  size: 688, 299
+  orig: 2562, 1442
+  offset: 669, 771
+  index: -1
+e_閉じ_逆への字
+  rotate: false
+  xy: 2, 3414
+  size: 671, 267
+  orig: 2562, 1442
+  offset: 673, 800
+  index: -1
+e_驚き
+  rotate: false
+  xy: 2802, 3230
+  size: 723, 368
+  orig: 2562, 1442
+  offset: 661, 769
+  index: -1
+g_メガネ
+  rotate: false
+  xy: 1979, 2767
+  size: 860, 461
+  orig: 2562, 1442
+  offset: 593, 661
+  index: -1
+m_閉じ_への字
+  rotate: false
+  xy: 5, 3824
+  size: 77, 42
+  orig: 2562, 1442
+  offset: 865, 635
+  index: -1
+m_閉じ_逆への字
+  rotate: false
+  xy: 84, 3815
+  size: 124, 51
+  orig: 2562, 1442
+  offset: 848, 639
+  index: -1
+m_開き大
+  rotate: true
+  xy: 450, 3748
+  size: 118, 175
+  orig: 2562, 1442
+  offset: 840, 560
+  index: -1
+m_開き小
+  rotate: true
+  xy: 351, 3780
+  size: 86, 97
+  orig: 2562, 1442
+  offset: 864, 616
+  index: -1
+m_食いしばり
+  rotate: false
+  xy: 210, 3782
+  size: 139, 84
+  orig: 2562, 1442
+  offset: 834, 622
+  index: -1
+o_赤面_強
+  rotate: false
+  xy: 553, 2397
+  size: 679, 649
+  orig: 2562, 1442
+  offset: 695, 469
+  index: -1
+o_赤面_通常
+  rotate: false
+  xy: 1305, 2899
+  size: 672, 455
+  orig: 2562, 1442
+  offset: 695, 558
+  index: -1
+p01
+  rotate: true
+  xy: 627, 3683
+  size: 183, 699
+  orig: 2562, 1442
+  offset: 778, 10
+  index: -1
+p02
+  rotate: false
+  xy: 2, 1705
+  size: 1230, 690
+  orig: 2562, 1442
+  offset: 271, 1
+  index: -1
+p02b
+  rotate: false
+  xy: 1972, 2036
+  size: 1226, 682
+  orig: 2562, 1442
+  offset: 268, 1
+  index: -1
+p03
+  rotate: false
+  xy: 3527, 2993
+  size: 422, 412
+  orig: 2562, 1442
+  offset: 1023, 236
+  index: -1
+p04
+  rotate: false
+  xy: 3200, 1968
+  size: 750, 750
+  orig: 2562, 1442
+  offset: 301, 1
+  index: -1
+p04b
+  rotate: true
+  xy: 1234, 2185
+  size: 712, 736
+  orig: 2562, 1442
+  offset: 318, 1
+  index: -1
+p05
+  rotate: false
+  xy: 1234, 1316
+  size: 1052, 718
+  orig: 2562, 1442
+  offset: 140, 32
+  index: -1
+p07
+  rotate: false
+  xy: 3696, 3407
+  size: 389, 459
+  orig: 2562, 1442
+  offset: 376, 1
+  index: -1
+p08
+  rotate: false
+  xy: 2841, 2720
+  size: 549, 508
+  orig: 2562, 1442
+  offset: 0, 1
+  index: -1
+p08b
+  rotate: false
+  xy: 2, 2538
+  size: 549, 508
+  orig: 2562, 1442
+  offset: 0, 1
+  index: -1
+びく
+  rotate: false
+  xy: 2, 2
+  size: 1561, 1312
+  orig: 2562, 1442
+  offset: 404, 56
+  index: -1
+吐息
+  rotate: false
+  xy: 2288, 952
+  size: 1736, 1014
+  orig: 2562, 1442
+  offset: 126, 32
+  index: -1
+汗
+  rotate: true
+  xy: 2, 3048
+  size: 322, 1301
+  orig: 2562, 1442
+  offset: 721, 13
+  index: -1
+
+CG192.png
+size: 3155,1445
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+base
+  rotate: false
+  xy: 1605, 2
+  size: 1548, 1441
+  orig: 2562, 1442
+  offset: 350, 0
+  index: -1
+p06
+  rotate: false
+  xy: 2, 15
+  size: 1601, 1428
+  orig: 2562, 1442
+  offset: 356, 1
+  index: -1

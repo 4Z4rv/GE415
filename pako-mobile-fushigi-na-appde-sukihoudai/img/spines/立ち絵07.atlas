@@ -1,0 +1,160 @@
+
+立ち絵07.png
+size: 1290,780
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b_困り
+  rotate: false
+  xy: 2, 4
+  size: 190, 47
+  orig: 1202, 1442
+  offset: 448, 1040
+  index: -1
+b_怒り
+  rotate: false
+  xy: 820, 10
+  size: 196, 46
+  orig: 1202, 1442
+  offset: 445, 1040
+  index: -1
+b_通常
+  rotate: false
+  xy: 1037, 87
+  size: 223, 34
+  orig: 1202, 1442
+  offset: 431, 1044
+  index: -1
+b_驚き
+  rotate: false
+  xy: 1035, 31
+  size: 220, 54
+  orig: 1202, 1442
+  offset: 433, 1043
+  index: -1
+e_アヘ
+  rotate: false
+  xy: 772, 58
+  size: 261, 54
+  orig: 1202, 1442
+  offset: 423, 970
+  index: -1
+e_細め
+  rotate: false
+  xy: 490, 22
+  size: 260, 54
+  orig: 1202, 1442
+  offset: 422, 969
+  index: -1
+e_通常
+  rotate: false
+  xy: 222, 4
+  size: 266, 72
+  orig: 1202, 1442
+  offset: 417, 966
+  index: -1
+e_閉じ_への字
+  rotate: false
+  xy: 1037, 156
+  size: 246, 37
+  orig: 1202, 1442
+  offset: 432, 975
+  index: -1
+e_閉じ_逆への字
+  rotate: false
+  xy: 1037, 123
+  size: 242, 31
+  orig: 1202, 1442
+  offset: 431, 969
+  index: -1
+e_驚き
+  rotate: false
+  xy: 772, 114
+  size: 263, 79
+  orig: 1202, 1442
+  offset: 419, 964
+  index: -1
+g_メガネ
+  rotate: false
+  xy: 507, 104
+  size: 263, 89
+  orig: 1202, 1442
+  offset: 414, 946
+  index: -1
+m_アヘ
+  rotate: false
+  xy: 1257, 15
+  size: 28, 59
+  orig: 1202, 1442
+  offset: 534, 864
+  index: -1
+m_通常
+  rotate: true
+  xy: 1262, 76
+  size: 45, 26
+  orig: 1202, 1442
+  offset: 529, 894
+  index: -1
+m_閉じ_への字
+  rotate: true
+  xy: 1018, 16
+  size: 40, 8
+  orig: 1202, 1442
+  offset: 532, 907
+  index: -1
+m_閉じ_逆への字
+  rotate: true
+  xy: 752, 57
+  size: 45, 14
+  orig: 1202, 1442
+  offset: 530, 904
+  index: -1
+m_開き大
+  rotate: false
+  xy: 768, 9
+  size: 50, 47
+  orig: 1202, 1442
+  offset: 527, 882
+  index: -1
+m_開き小
+  rotate: false
+  xy: 507, 78
+  size: 29, 24
+  orig: 1202, 1442
+  offset: 536, 898
+  index: -1
+m_食いしばり
+  rotate: true
+  xy: 194, 2
+  size: 49, 21
+  orig: 1202, 1442
+  offset: 529, 898
+  index: -1
+o_赤面_強
+  rotate: false
+  xy: 222, 78
+  size: 283, 115
+  orig: 1202, 1442
+  offset: 438, 891
+  index: -1
+p_マスク
+  rotate: false
+  xy: 2, 53
+  size: 218, 140
+  orig: 1202, 1442
+  offset: 454, 839
+  index: -1
+ベース
+  rotate: true
+  xy: 2, 195
+  size: 583, 1277
+  orig: 1202, 1442
+  offset: 285, 0
+  index: -1
+汗
+  rotate: false
+  xy: 752, 27
+  size: 12, 28
+  orig: 1202, 1442
+  offset: 620, 909
+  index: -1

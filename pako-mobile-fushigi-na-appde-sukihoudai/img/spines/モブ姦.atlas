@@ -1,0 +1,971 @@
+
+モブ姦.png
+size: 4068,3919
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b02_アイドル_エフェクト
+  rotate: true
+  xy: 751, 819
+  size: 545, 738
+  orig: 3062, 1942
+  offset: 549, 933
+  index: -1
+b_01_OL_エフェクト
+  rotate: true
+  xy: 2247, 656
+  size: 558, 740
+  orig: 3062, 1942
+  offset: 541, 933
+  index: -1
+b_04_ボーイッシュ_エフェクト
+  rotate: true
+  xy: 2970, 2
+  size: 620, 735
+  orig: 3062, 1942
+  offset: 522, 933
+  index: -1
+b_06_一般女性_エフェクト
+  rotate: true
+  xy: 2, 308
+  size: 594, 732
+  orig: 3062, 1942
+  offset: 513, 936
+  index: -1
+b_07_女学生_エフェクト
+  rotate: true
+  xy: 2989, 624
+  size: 569, 736
+  orig: 3062, 1942
+  offset: 539, 926
+  index: -1
+b_08_女教員_エフェクト
+  rotate: true
+  xy: 2239, 35
+  size: 619, 729
+  orig: 3062, 1942
+  offset: 499, 926
+  index: -1
+b_09_婦警_エフェクト
+  rotate: true
+  xy: 1491, 799
+  size: 551, 754
+  orig: 3062, 1942
+  offset: 533, 928
+  index: -1
+b_10_水着_エフェクト
+  rotate: true
+  xy: 2, 904
+  size: 521, 747
+  orig: 3062, 1942
+  offset: 551, 930
+  index: -1
+f_01_OL_エフェクト
+  rotate: false
+  xy: 1275, 1827
+  size: 800, 424
+  orig: 3062, 1942
+  offset: 1112, 412
+  index: -1
+f_01_男_finger_シルエット
+  rotate: false
+  xy: 2, 2895
+  size: 612, 318
+  orig: 3062, 1942
+  offset: 1229, 431
+  index: -1
+f_01_男_finger_通常
+  rotate: false
+  xy: 616, 2893
+  size: 612, 318
+  orig: 3062, 1942
+  offset: 1229, 431
+  index: -1
+f_02_アイドル_エフェクト
+  rotate: false
+  xy: 2077, 1815
+  size: 788, 436
+  orig: 3062, 1942
+  offset: 1123, 398
+  index: -1
+f_02_男_finger_シルエット
+  rotate: false
+  xy: 1230, 2893
+  size: 626, 318
+  orig: 3062, 1942
+  offset: 1225, 431
+  index: -1
+f_02_男_finger_通常
+  rotate: false
+  xy: 1858, 2893
+  size: 626, 318
+  orig: 3062, 1942
+  offset: 1225, 431
+  index: -1
+f_03_ギタリスト_エフェクト
+  rotate: false
+  xy: 2457, 1216
+  size: 772, 489
+  orig: 3062, 1942
+  offset: 1124, 355
+  index: -1
+f_03_男_finger_シルエット
+  rotate: false
+  xy: 3101, 2797
+  size: 645, 318
+  orig: 3062, 1942
+  offset: 1202, 431
+  index: -1
+f_03_男_finger_通常
+  rotate: false
+  xy: 608, 2573
+  size: 645, 318
+  orig: 3062, 1942
+  offset: 1202, 431
+  index: -1
+f_04_ボーイッシュ_エフェクト
+  rotate: false
+  xy: 3231, 1195
+  size: 775, 510
+  orig: 3062, 1942
+  offset: 1121, 348
+  index: -1
+f_04_男_finger_シルエット
+  rotate: false
+  xy: 2486, 2893
+  size: 613, 318
+  orig: 3062, 1942
+  offset: 1223, 431
+  index: -1
+f_04_男_finger_通常
+  rotate: false
+  xy: 1255, 2573
+  size: 613, 318
+  orig: 3062, 1942
+  offset: 1223, 431
+  index: -1
+f_05_メイド_エフェクト
+  rotate: false
+  xy: 762, 1366
+  size: 781, 459
+  orig: 3062, 1942
+  offset: 1121, 353
+  index: -1
+f_05_男_finger_シルエット
+  rotate: false
+  xy: 2962, 2152
+  size: 615, 323
+  orig: 3062, 1942
+  offset: 1223, 424
+  index: -1
+f_05_男_finger_通常
+  rotate: true
+  xy: 3674, 1950
+  size: 615, 323
+  orig: 3062, 1942
+  offset: 1223, 424
+  index: -1
+f_06_男_finger_シルエット
+  rotate: false
+  xy: 2, 2575
+  size: 604, 318
+  orig: 3062, 1942
+  offset: 1228, 431
+  index: -1
+f_06_男_finger_通常
+  rotate: false
+  xy: 1870, 2573
+  size: 604, 318
+  orig: 3062, 1942
+  offset: 1228, 431
+  index: -1
+f_07_女学生_エフェクト
+  rotate: false
+  xy: 2, 1427
+  size: 758, 448
+  orig: 3062, 1942
+  offset: 1131, 380
+  index: -1
+f_07_男_finger_シルエット
+  rotate: false
+  xy: 2476, 2573
+  size: 597, 318
+  orig: 3062, 1942
+  offset: 1233, 431
+  index: -1
+f_07_男_finger_通常
+  rotate: false
+  xy: 3075, 2477
+  size: 597, 318
+  orig: 3062, 1942
+  offset: 1233, 431
+  index: -1
+f_08_女教員_エフェクト
+  rotate: false
+  xy: 2867, 1707
+  size: 787, 443
+  orig: 3062, 1942
+  offset: 1122, 384
+  index: -1
+f_08_男_finger_シルエット
+  rotate: false
+  xy: 2, 2255
+  size: 601, 318
+  orig: 3062, 1942
+  offset: 1228, 427
+  index: -1
+f_08_男_finger_通常
+  rotate: false
+  xy: 605, 2253
+  size: 601, 318
+  orig: 3062, 1942
+  offset: 1228, 427
+  index: -1
+f_09_婦警_エフェクト
+  rotate: false
+  xy: 1450, 200
+  size: 787, 597
+  orig: 3062, 1942
+  offset: 1123, 324
+  index: -1
+f_09_男_finger_シルエット
+  rotate: false
+  xy: 1208, 2253
+  size: 600, 318
+  orig: 3062, 1942
+  offset: 1230, 521
+  index: -1
+f_09_男_finger_通常
+  rotate: false
+  xy: 1810, 2253
+  size: 600, 318
+  orig: 3062, 1942
+  offset: 1230, 521
+  index: -1
+f_10_水着_エフェクト
+  rotate: false
+  xy: 1545, 1352
+  size: 910, 461
+  orig: 3062, 1942
+  offset: 1125, 352
+  index: -1
+f_10_男_finger_シルエット
+  rotate: true
+  xy: 3748, 2567
+  size: 548, 318
+  orig: 3062, 1942
+  offset: 1228, 411
+  index: -1
+f_10_男_finger_通常
+  rotate: false
+  xy: 2412, 2253
+  size: 548, 318
+  orig: 3062, 1942
+  offset: 1228, 411
+  index: -1
+f_女_body
+  rotate: true
+  xy: 736, 216
+  size: 601, 712
+  orig: 3062, 1942
+  offset: 1230, 1
+  index: -1
+s_01_表情01
+  rotate: true
+  xy: 3524, 3669
+  size: 248, 288
+  orig: 3062, 1942
+  offset: 900, 833
+  index: -1
+s_01_表情02
+  rotate: false
+  xy: 3814, 3632
+  size: 248, 285
+  orig: 3062, 1942
+  offset: 898, 826
+  index: -1
+s_01_表情03
+  rotate: true
+  xy: 542, 3215
+  size: 263, 365
+  orig: 3062, 1942
+  offset: 895, 789
+  index: -1
+s_02_表情01
+  rotate: true
+  xy: 502, 3480
+  size: 248, 288
+  orig: 3062, 1942
+  offset: 900, 833
+  index: -1
+s_02_表情02
+  rotate: false
+  xy: 2, 3568
+  size: 248, 285
+  orig: 3062, 1942
+  offset: 898, 826
+  index: -1
+s_02_表情03
+  rotate: true
+  xy: 909, 3213
+  size: 263, 365
+  orig: 3062, 1942
+  offset: 895, 789
+  index: -1
+s_03_表情01
+  rotate: true
+  xy: 792, 3480
+  size: 248, 288
+  orig: 3062, 1942
+  offset: 900, 833
+  index: -1
+s_03_表情02
+  rotate: false
+  xy: 252, 3498
+  size: 248, 285
+  orig: 3062, 1942
+  offset: 898, 826
+  index: -1
+s_03_表情03
+  rotate: true
+  xy: 1276, 3213
+  size: 263, 365
+  orig: 3062, 1942
+  offset: 895, 789
+  index: -1
+s_04_表情01
+  rotate: true
+  xy: 1082, 3478
+  size: 248, 288
+  orig: 3062, 1942
+  offset: 900, 833
+  index: -1
+s_04_表情02
+  rotate: true
+  xy: 1372, 3478
+  size: 248, 285
+  orig: 3062, 1942
+  offset: 898, 826
+  index: -1
+s_04_表情03
+  rotate: true
+  xy: 1643, 3213
+  size: 263, 365
+  orig: 3062, 1942
+  offset: 895, 789
+  index: -1
+s_05_表情01
+  rotate: true
+  xy: 2, 3875
+  size: 42, 61
+  orig: 3062, 1942
+  offset: 1106, 833
+  index: -1
+s_05_表情02
+  rotate: true
+  xy: 181, 3855
+  size: 62, 74
+  orig: 3062, 1942
+  offset: 1084, 826
+  index: -1
+s_05_表情03
+  rotate: true
+  xy: 65, 3872
+  size: 45, 114
+  orig: 3062, 1942
+  offset: 1113, 789
+  index: -1
+s_06_メガネ
+  rotate: false
+  xy: 257, 3785
+  size: 263, 132
+  orig: 3062, 1942
+  offset: 889, 929
+  index: -1
+s_06_表情01
+  rotate: true
+  xy: 1659, 3478
+  size: 248, 288
+  orig: 3062, 1942
+  offset: 900, 833
+  index: -1
+s_06_表情02
+  rotate: true
+  xy: 1949, 3478
+  size: 248, 285
+  orig: 3062, 1942
+  offset: 898, 826
+  index: -1
+s_06_表情03
+  rotate: true
+  xy: 2010, 3213
+  size: 263, 365
+  orig: 3062, 1942
+  offset: 895, 789
+  index: -1
+s_07_表情01
+  rotate: true
+  xy: 2236, 3478
+  size: 248, 288
+  orig: 3062, 1942
+  offset: 900, 833
+  index: -1
+s_07_表情02
+  rotate: true
+  xy: 2526, 3478
+  size: 248, 285
+  orig: 3062, 1942
+  offset: 898, 826
+  index: -1
+s_07_表情03
+  rotate: true
+  xy: 2377, 3213
+  size: 263, 365
+  orig: 3062, 1942
+  offset: 895, 789
+  index: -1
+s_08_表情01
+  rotate: true
+  xy: 2813, 3478
+  size: 248, 288
+  orig: 3062, 1942
+  offset: 900, 833
+  index: -1
+s_08_表情02
+  rotate: true
+  xy: 3103, 3478
+  size: 248, 285
+  orig: 3062, 1942
+  offset: 898, 826
+  index: -1
+s_08_表情03
+  rotate: true
+  xy: 2744, 3213
+  size: 263, 365
+  orig: 3062, 1942
+  offset: 895, 789
+  index: -1
+s_09_表情01
+  rotate: true
+  xy: 3390, 3419
+  size: 248, 288
+  orig: 3062, 1942
+  offset: 900, 833
+  index: -1
+s_09_表情02
+  rotate: true
+  xy: 3680, 3382
+  size: 248, 285
+  orig: 3062, 1942
+  offset: 898, 826
+  index: -1
+s_09_表情03
+  rotate: true
+  xy: 3111, 3154
+  size: 263, 365
+  orig: 3062, 1942
+  offset: 895, 789
+  index: -1
+s_10_表情01
+  rotate: true
+  xy: 252, 3230
+  size: 248, 288
+  orig: 3062, 1942
+  offset: 900, 833
+  index: -1
+s_10_表情02
+  rotate: false
+  xy: 2, 3281
+  size: 248, 285
+  orig: 3062, 1942
+  offset: 898, 826
+  index: -1
+s_10_表情03
+  rotate: true
+  xy: 3478, 3117
+  size: 263, 365
+  orig: 3062, 1942
+  offset: 895, 789
+  index: -1
+s_女_leg_05_メイド
+  rotate: false
+  xy: 1298, 3728
+  size: 1111, 189
+  orig: 3062, 1942
+  offset: 1950, 1006
+  index: -1
+s_女_leg_06_一般女性
+  rotate: false
+  xy: 2, 1877
+  size: 1271, 374
+  orig: 3062, 1942
+  offset: 1790, 821
+  index: -1
+s_女_leg_07_女学生
+  rotate: false
+  xy: 2411, 3728
+  size: 1111, 189
+  orig: 3062, 1942
+  offset: 1950, 1006
+  index: -1
+s_男_finger_シルエット
+  rotate: false
+  xy: 910, 3730
+  size: 386, 187
+  orig: 3062, 1942
+  offset: 2057, 979
+  index: -1
+s_男_finger_通常
+  rotate: false
+  xy: 522, 3730
+  size: 386, 187
+  orig: 3062, 1942
+  offset: 2057, 979
+  index: -1
+
+モブ姦2.png
+size: 3895,3813
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b_03_ギタリスト_エフェクト
+  rotate: true
+  xy: 3175, 3143
+  size: 668, 718
+  orig: 3062, 1942
+  offset: 526, 933
+  index: -1
+b_05_メイド_エフェクト
+  rotate: true
+  xy: 813, 3186
+  size: 625, 727
+  orig: 3062, 1942
+  offset: 488, 934
+  index: -1
+b_男_arm_シルエット
+  rotate: true
+  xy: 2, 982
+  size: 781, 1674
+  orig: 3062, 1942
+  offset: 961, 267
+  index: -1
+b_男_arm_通常
+  rotate: true
+  xy: 1678, 932
+  size: 781, 1674
+  orig: 3062, 1942
+  offset: 961, 267
+  index: -1
+f_01_OL
+  rotate: true
+  xy: 1353, 2484
+  size: 682, 726
+  orig: 3062, 1942
+  offset: 1193, 1
+  index: -1
+f_02_アイドル
+  rotate: false
+  xy: 2496, 1715
+  size: 916, 727
+  orig: 3062, 1942
+  offset: 1080, 0
+  index: -1
+f_03_ギタリスト
+  rotate: true
+  xy: 854, 1765
+  size: 717, 916
+  orig: 3062, 1942
+  offset: 1178, 1
+  index: -1
+f_04_ボーイッシュ
+  rotate: true
+  xy: 2809, 2444
+  size: 697, 804
+  orig: 3062, 1942
+  offset: 1177, 8
+  index: -1
+f_05_メイド
+  rotate: true
+  xy: 1542, 3168
+  size: 643, 810
+  orig: 3062, 1942
+  offset: 1205, 1
+  index: -1
+f_06_一般女性
+  rotate: false
+  xy: 2, 179
+  size: 900, 801
+  orig: 3062, 1942
+  offset: 1080, 1
+  index: -1
+f_06_一般女性_エフェクト
+  rotate: false
+  xy: 2, 3191
+  size: 809, 620
+  orig: 3062, 1942
+  offset: 1098, 216
+  index: -1
+f_07_女学生
+  rotate: true
+  xy: 2081, 2455
+  size: 695, 726
+  orig: 3062, 1942
+  offset: 1193, 1
+  index: -1
+f_08_女教員
+  rotate: false
+  xy: 1772, 1732
+  size: 722, 721
+  orig: 3062, 1942
+  offset: 1192, 1
+  index: -1
+f_09_婦警
+  rotate: true
+  xy: 2354, 3152
+  size: 659, 819
+  orig: 3062, 1942
+  offset: 1203, 1
+  index: -1
+f_10_水着
+  rotate: false
+  xy: 2, 1801
+  size: 850, 714
+  orig: 3062, 1942
+  offset: 1135, 1
+  index: -1
+s_05_メイド_エフェクト
+  rotate: false
+  xy: 2268, 2
+  size: 1458, 928
+  orig: 3062, 1942
+  offset: 408, 503
+  index: -1
+s_女_leg
+  rotate: false
+  xy: 904, 5
+  size: 1362, 925
+  orig: 3062, 1942
+  offset: 1699, 270
+  index: -1
+s_女_leg_02_アイドル
+  rotate: false
+  xy: 2, 2517
+  size: 1349, 667
+  orig: 3062, 1942
+  offset: 1712, 528
+  index: -1
+
+モブ姦3.png
+size: 3739,4096
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+f_男_body_シルエット
+  rotate: false
+  xy: 2, 2154
+  size: 2275, 1940
+  orig: 3062, 1942
+  offset: 423, 1
+  index: -1
+f_男_body_通常
+  rotate: false
+  xy: 2, 212
+  size: 2275, 1940
+  orig: 3062, 1942
+  offset: 423, 1
+  index: -1
+s_06_一般女性
+  rotate: true
+  xy: 2279, 1456
+  size: 2638, 1458
+  orig: 3062, 1942
+  offset: 423, 1
+  index: -1
+s_10_水着_エフェクト
+  rotate: true
+  xy: 2279, 2
+  size: 1452, 950
+  orig: 3062, 1942
+  offset: 414, 504
+  index: -1
+
+モブ姦4.png
+size: 3970,3945
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b_10_水着
+  rotate: false
+  xy: 2571, 62
+  size: 1219, 1304
+  orig: 3062, 1942
+  offset: 567, 344
+  index: -1
+s_02_アイドル
+  rotate: true
+  xy: 2566, 1368
+  size: 2575, 1402
+  orig: 3062, 1942
+  offset: 486, 1
+  index: -1
+s_05_メイド
+  rotate: false
+  xy: 2, 2516
+  size: 2562, 1427
+  orig: 3062, 1942
+  offset: 499, 1
+  index: -1
+s_07_女学生
+  rotate: false
+  xy: 2, 2
+  size: 2567, 1364
+  orig: 3062, 1942
+  offset: 494, 1
+  index: -1
+s_男_body_シルエット
+  rotate: true
+  xy: 2, 1430
+  size: 1084, 1937
+  orig: 3062, 1942
+  offset: 1831, 1
+  index: -1
+
+モブ姦5.png
+size: 4018,3966
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b_03_ギタリスト
+  rotate: true
+  xy: 2311, 66
+  size: 1338, 1705
+  orig: 3062, 1942
+  offset: 616, 1
+  index: -1
+b_男_body_シルエット
+  rotate: true
+  xy: 2, 1433
+  size: 1177, 1940
+  orig: 3062, 1942
+  offset: 1334, 1
+  index: -1
+s_03_ギタリスト
+  rotate: false
+  xy: 2, 2
+  size: 2307, 1402
+  orig: 3062, 1942
+  offset: 297, 1
+  index: -1
+s_女_body_貧
+  rotate: false
+  xy: 2, 2612
+  size: 2558, 1352
+  orig: 3062, 1942
+  offset: 503, 1
+  index: -1
+s_女_body_通常
+  rotate: true
+  xy: 2562, 1406
+  size: 2558, 1352
+  orig: 3062, 1942
+  offset: 503, 1
+  index: -1
+
+モブ姦6.png
+size: 4054,3810
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b_09_婦警
+  rotate: true
+  xy: 2171, 2136
+  size: 1672, 1881
+  orig: 3062, 1942
+  offset: 417, 1
+  index: -1
+s_04_ボーイッシュ
+  rotate: false
+  xy: 2, 2353
+  size: 2167, 1455
+  orig: 3062, 1942
+  offset: 425, 1
+  index: -1
+s_08_女教員
+  rotate: true
+  xy: 1390, 37
+  size: 2097, 1375
+  orig: 3062, 1942
+  offset: 495, 1
+  index: -1
+s_09_婦警
+  rotate: true
+  xy: 2, 165
+  size: 2186, 1386
+  orig: 3062, 1942
+  offset: 406, 1
+  index: -1
+s_10_水着
+  rotate: true
+  xy: 2767, 2
+  size: 2132, 1256
+  orig: 3062, 1942
+  offset: 460, 101
+  index: -1
+
+モブ姦7.png
+size: 3679,3937
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b_05_メイド
+  rotate: false
+  xy: 2108, 2267
+  size: 1569, 1668
+  orig: 3062, 1942
+  offset: 609, 1
+  index: -1
+b_女_body_貧乳
+  rotate: false
+  xy: 2, 987
+  size: 1554, 1590
+  orig: 3062, 1942
+  offset: 663, 1
+  index: -1
+b_男_body_通常
+  rotate: true
+  xy: 1558, 1088
+  size: 1177, 1940
+  orig: 3062, 1942
+  offset: 1334, 1
+  index: -1
+s_01_OL
+  rotate: false
+  xy: 2, 2579
+  size: 2104, 1356
+  orig: 3062, 1942
+  offset: 488, 1
+  index: -1
+s_02_アイドル_エフェクト
+  rotate: false
+  xy: 2, 25
+  size: 1468, 960
+  orig: 3062, 1942
+  offset: 398, 505
+  index: -1
+s_男_body_通常
+  rotate: true
+  xy: 1558, 2
+  size: 1084, 1937
+  orig: 3062, 1942
+  offset: 1831, 1
+  index: -1
+
+モブ姦8.png
+size: 4039,3291
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b_04_ボーイッシュ
+  rotate: false
+  xy: 1416, 2
+  size: 1267, 1695
+  orig: 3062, 1942
+  offset: 593, 1
+  index: -1
+b_06_一般女性
+  rotate: false
+  xy: 1558, 1746
+  size: 1433, 1543
+  orig: 3062, 1942
+  offset: 576, 102
+  index: -1
+b_07_女学生
+  rotate: false
+  xy: 2, 91
+  size: 1412, 1606
+  orig: 3062, 1942
+  offset: 647, 1
+  index: -1
+b_08_女教員
+  rotate: false
+  xy: 2685, 72
+  size: 1352, 1606
+  orig: 3062, 1942
+  offset: 623, 1
+  index: -1
+b_女_body_通常
+  rotate: false
+  xy: 2, 1699
+  size: 1554, 1590
+  orig: 3062, 1942
+  offset: 663, 1
+  index: -1
+s_03_ギタリスト_エフェクト
+  rotate: true
+  xy: 2993, 1680
+  size: 1609, 951
+  orig: 3062, 1942
+  offset: 257, 504
+  index: -1
+
+モブ姦9.png
+size: 3765,3881
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b_01_OL
+  rotate: false
+  xy: 2, 668
+  size: 1315, 1604
+  orig: 3062, 1942
+  offset: 627, 1
+  index: -1
+b_02_アイドル
+  rotate: false
+  xy: 2, 2274
+  size: 1321, 1605
+  orig: 3062, 1942
+  offset: 583, 1
+  index: -1
+s_01_OL_エフェクト
+  rotate: false
+  xy: 2302, 2930
+  size: 1461, 949
+  orig: 3062, 1942
+  offset: 405, 505
+  index: -1
+s_04_ボーイッシュ_エフェクト
+  rotate: false
+  xy: 2302, 1968
+  size: 1458, 960
+  orig: 3062, 1942
+  offset: 408, 505
+  index: -1
+s_06_一般女性_エフェクト
+  rotate: false
+  xy: 2300, 2
+  size: 1456, 955
+  orig: 3062, 1942
+  offset: 410, 505
+  index: -1
+s_07_女学生_エフェクト
+  rotate: true
+  xy: 1325, 2418
+  size: 1461, 975
+  orig: 3062, 1942
+  offset: 405, 491
+  index: -1
+s_08_女教員_エフェクト
+  rotate: true
+  xy: 1319, 811
+  size: 1461, 979
+  orig: 3062, 1942
+  offset: 405, 494
+  index: -1
+s_09_婦警_エフェクト
+  rotate: false
+  xy: 2300, 959
+  size: 1456, 1007
+  orig: 3062, 1942
+  offset: 410, 479
+  index: -1
