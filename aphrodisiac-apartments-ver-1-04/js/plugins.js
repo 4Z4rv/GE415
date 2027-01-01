@@ -42,8 +42,8 @@ var $plugins = [{
   "status": true,
   "description": "テキストファイル(.txtファイルなど)から「文章の表示」イベントコマンドに簡単に変換するための、開発支援プラグインです。ツクールMV・MZの両方に対応しています。",
   "parameters": {
-    "Default Window Position": "下",
-    "Default Background": "ウインドウ",
+    "Default Window Position": "Xuống",
+    "Default Background": "Cửa sổ",
     "Default Scenario Folder": "text",
     "Default Scenario File": "message.txt",
     "Default Common Event ID": "1",
@@ -142,7 +142,7 @@ var $plugins = [{
   "status": true,
   "description": "メッセージウィンドウ一時消去プラグイン",
   "parameters": {
-    "triggerButton": "[\"右クリック\"]",
+    "triggerButton": "[\"Chuột phải\"]",
     "triggerSwitch": "0",
     "syncSwitch": "false",
     "linkPictureNumbers": "[]",
@@ -224,7 +224,7 @@ var $plugins = [{
   "parameters": {
     "Max Page Row": "6",
     "Disabled Position": "none",
-    "Choice Help Commands": "[\"ChoiceHelp\",\"<ChoiceHelp>\",\"選択肢ヘルプ\",\"<選択肢ヘルプ>\"]"
+    "Choice Help Commands": "[\"ChoiceHelp\",\"<ChoiceHelp>\",\"Trợ giúp lựa chọn\",\"<Trợ giúp lựa chọn>\"]"
   }
 }, {
   "name": "PANDA_ControlSelfSwitches",

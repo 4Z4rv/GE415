@@ -289,7 +289,7 @@
         const result = param.triggerButton.some(function(button) {
             switch (button) {
                 case '':
-                case '右クリック':
+                case 'Chuột phải':
                 case 'light_click':
                     return TouchInput.isCancelled();
                 case 'ok':

@@ -464,7 +464,7 @@ NuunManager.getMetaCode = function(object, method) {
     const meta = object.meta[method];
     if (!meta) return null;
     if (meta.indexOf('[') >= 0) {
-        const log = ($gameSystem.isJapanese() ? "パラメータに[]が含まれています。[]を外して記入して下さい。" : "The parameter contains []. Please remove the [] and enter it.");
+        const log = ($gameSystem.isJapanese() ? "Tham số có chứa []. Hãy bỏ [] khi nhập." : "The parameter contains []. Please remove the [] and enter it.");
         throw ["ParameterError", log];
     }
     return meta;
@@ -474,7 +474,7 @@ NuunManager.getMetaCodeList = function(object, method) {
     const meta = object.meta[method];
     if (!meta) return null;
     if (meta.indexOf('[') >= 0) {
-        const log = ($gameSystem.isJapanese() ? "パラメータに[]が含まれています。[]を外して記入して下さい。" : "The parameter contains []. Please remove the [] and enter it.");
+        const log = ($gameSystem.isJapanese() ? "Tham số có chứa []. Hãy bỏ [] khi nhập." : "The parameter contains []. Please remove the [] and enter it.");
         throw ["ParameterError", log];
     }
     return meta.split(',');

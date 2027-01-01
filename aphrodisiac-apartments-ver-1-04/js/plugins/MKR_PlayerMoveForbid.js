@@ -112,7 +112,7 @@
         if (param in Parameters) {
             value = String(Parameters[param]);
         } else {
-            throw new Error("[CheckParam] プラグインパラメーターがありません: " + param);
+            throw new Error("[CheckParam] Không có tham số plugin: " + param);
         }
 
         switch (type) {
@@ -127,11 +127,11 @@
                     value = (def != "") ? def : value;
                 }
                 if (!value.match(/^(\d+)$/i)) {
-                    throw new Error("[CheckParam] " + param + "の値がスイッチではありません: " + param + " : " + value);
+                    throw new Error("[CheckParam] " + param + " giá trị không phải là công tắc: " + param + " : " + value);
                 }
                 break;
             default:
-                throw new Error("[CheckParam] " + param + "のタイプが不正です: " + type);
+                throw new Error("[CheckParam] " + param + " kiểu không hợp lệ: " + type);
                 break;
         }
 

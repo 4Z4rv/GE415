@@ -524,9 +524,9 @@ function Sprite_Frame() {
     //=============================================================================
     // パラメータの取得と整形
     //=============================================================================
-    var skipKeyName = getParamString(['SkipKey', 'スキップキー']).toLowerCase();
+    var skipKeyName = getParamString(['SkipKey', 'Phím bỏ qua']).toLowerCase();
     var skipKeyCode = Input.keyCodeReverseMapper[skipKeyName];
-    var autoKeyName = getParamString(['AutoKey', 'オートキー']).toLowerCase();
+    var autoKeyName = getParamString(['AutoKey', 'Phím tự động']).toLowerCase();
     var autoKeyCode = Input.keyCodeReverseMapper[autoKeyName];
     if (skipKeyCode) {
         if (!Input.keyMapper[skipKeyCode]) {
@@ -542,26 +542,26 @@ function Sprite_Frame() {
             autoKeyName = Input.keyMapper[autoKeyCode];
         }
     }
-    var paramSkipPicture          = getParamString(['SkipPicture', 'スキップピクチャ']);
-    var paramSkipPictureX         = getParamNumber(['SkipPictureX', 'スキップピクチャX']);
-    var paramSkipPictureY         = getParamNumber(['SkipPictureY', 'スキップピクチャY']);
-    var paramAutoPicture          = getParamString(['AutoPicture', 'オートピクチャ']);
-    var paramAutoPictureX         = getParamNumber(['AutoPictureX', 'オートピクチャX']);
-    var paramAutoPictureY         = getParamNumber(['AutoPictureY', 'オートピクチャY']);
-    var paramSwitchPicture        = getParamString(['SwitchPicture', 'スイッチピクチャ']);
-    var paramSwitchPictureX       = getParamNumber(['SwitchPictureX', 'スイッチピクチャX']);
-    var paramSwitchPictureY       = getParamNumber(['SwitchPictureY', 'スイッチピクチャY']);
-    var paramSwitchPictureTrigger = getParamNumber(['SwitchPictureTrigger', 'スイッチピクチャトリガー'], 0);
-    var paramPictureAnchor        = getParamNumber(['PictureAnchor', 'ボタン原点']);
-    var paramPictureSwitchId      = getParamNumber(['PictureSwitchId', 'ボタン表示スイッチID'], 0);
-    var paramPressingSkip         = getParamBoolean(['PressingSkip', '押し続けスキップ']);
-    var paramPictureOutOfPressing = getParamBoolean(['PictureOutOfPressing', 'ピクチャは押し続け対象外']);
-    var paramSkipSwitchId         = getParamNumber(['SkipSwitchId', 'スキップスイッチ'], 0);
-    var paramAutoSwitchIId        = getParamNumber(['AutoSwitchIId', 'オートスイッチ'], 0);
-    var paramInvalidSwitchId      = getParamNumber(['InvalidSwitchId', '無効化スイッチ'], 0);
-    var paramIconX                = getParamNumber(['IconX', 'アイコンX'], 0);
-    var paramIconY                = getParamNumber(['IconY', 'アイコンY'], 0);
-    var paramPicturePosType       = getParamString(['PicturePosType', 'ピクチャ座標タイプ']);
+    var paramSkipPicture          = getParamString(['SkipPicture', 'Hình ảnh bỏ qua']);
+    var paramSkipPictureX         = getParamNumber(['SkipPictureX', 'Hình ảnh bỏ qua X']);
+    var paramSkipPictureY         = getParamNumber(['SkipPictureY', 'Hình ảnh bỏ qua Y']);
+    var paramAutoPicture          = getParamString(['AutoPicture', 'Hình ảnh tự động']);
+    var paramAutoPictureX         = getParamNumber(['AutoPictureX', 'Hình ảnh tự động X']);
+    var paramAutoPictureY         = getParamNumber(['AutoPictureY', 'Hình ảnh tự động Y']);
+    var paramSwitchPicture        = getParamString(['SwitchPicture', 'Hình ảnh công tắc']);
+    var paramSwitchPictureX       = getParamNumber(['SwitchPictureX', 'Hình ảnh công tắc X']);
+    var paramSwitchPictureY       = getParamNumber(['SwitchPictureY', 'Hình ảnh công tắc Y']);
+    var paramSwitchPictureTrigger = getParamNumber(['SwitchPictureTrigger', 'Kích hoạt hình ảnh công tắc'], 0);
+    var paramPictureAnchor        = getParamNumber(['PictureAnchor', 'Gốc nút']);
+    var paramPictureSwitchId      = getParamNumber(['PictureSwitchId', 'ID công tắc hiển thị nút'], 0);
+    var paramPressingSkip         = getParamBoolean(['PressingSkip', 'Giữ để bỏ qua']);
+    var paramPictureOutOfPressing = getParamBoolean(['PictureOutOfPressing', 'Hình ảnh không thuộc đối tượng giữ']);
+    var paramSkipSwitchId         = getParamNumber(['SkipSwitchId', 'Công tắc bỏ qua'], 0);
+    var paramAutoSwitchIId        = getParamNumber(['AutoSwitchIId', 'Công tắc tự động'], 0);
+    var paramInvalidSwitchId      = getParamNumber(['InvalidSwitchId', 'Công tắc vô hiệu hóa'], 0);
+    var paramIconX                = getParamNumber(['IconX', 'Biểu tượng X'], 0);
+    var paramIconY                = getParamNumber(['IconY', 'Biểu tượng Y'], 0);
+    var paramPicturePosType       = getParamString(['PicturePosType', 'Kiểu tọa độ hình ảnh']);
     var paramSkipWait             = getParamBoolean(['skipWait']);
 
     //=============================================================================
@@ -572,7 +572,7 @@ function Sprite_Frame() {
     Game_Message.prototype.initialize = function() {
         _Game_Message_initialize.apply(this, arguments);
         this.clearSkipInfo();
-        this._autoClearSkipSwitch = getParamNumber(['ResetOnEndSwitch', '終了解除スイッチID']);
+        this._autoClearSkipSwitch = getParamNumber(['ResetOnEndSwitch', 'ID công tắc giải trừ khi kết thúc']);
     };
 
     Game_Message.prototype.toggleSkip = function() {
@@ -732,7 +732,7 @@ function Sprite_Frame() {
             // use in eval
             textSize = index - this._textState.index;
         }
-        var paramValue         = convertEscapeCharacters(getParamString(['AutoWaitFrame', 'オート待機フレーム'])) || 1;
+        var paramValue         = convertEscapeCharacters(getParamString(['AutoWaitFrame', 'Số frame chờ tự động'])) || 1;
         this._messageAutoCount = eval(paramValue);
     };
 
@@ -776,12 +776,12 @@ function Sprite_Frame() {
 
     Window_Message.prototype.updateAutoIcon = function() {
         if (this.messageSkip() && this.openness === 255) {
-            this._icon.refresh(getParamNumber(['SkipIcon', 'スキップアイコン']));
+            this._icon.refresh(getParamNumber(['SkipIcon', 'Biểu tượng bỏ qua']));
             this._icon.flashSpeed = 16;
             this._icon.flash      = true;
             this.updatePlacementIcon();
         } else if (this.messageAuto() && this.openness === 255) {
-            this._icon.refresh(getParamNumber(['AutoIcon', 'オートアイコン']));
+            this._icon.refresh(getParamNumber(['AutoIcon', 'Biểu tượng tự động']));
             this._icon.flashSpeed = 2;
             this._icon.flash      = true;
             this.updatePlacementIcon();

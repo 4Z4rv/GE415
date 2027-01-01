@@ -759,7 +759,7 @@ function createActorList(listText){
             actorChoice.setSwitchId(Number(obj.switchId));
             return actorChoice
         }
-        throw new Error("存在しないアクターが指定されました");
+        throw new Error("Đã chỉ định nhân vật không tồn tại");
     });
     return list;
 }
@@ -813,7 +813,7 @@ function memberRemove(arg){
     const list = createMemberList();
     if(list.length <=1){
         const msg = $gameSystem.isJapanese() ? 
-            "パーティメンバーが1人だけです。":
+            "Đội chỉ còn đúng 1 thành viên.":
             "There is only one party member.";
         throw new Error(msg);
     }

@@ -630,9 +630,9 @@ var drowsepost = drowsepost || {};
         // else _target = parseInt(_a[0]);
 
         // munokura
-        if ((_a[0] === 'this') || (_a[0] === 'このイベント')) {
+        if ((_a[0] === 'this') || (_a[0] === 'Sự kiện này')) {
             _target = _s;
-        } else if ((_a[0] === 'player') || (_a[0] === 'プレイヤー')) {
+        } else if ((_a[0] === 'player') || (_a[0] === 'Người chơi')) {
             _target = $gamePlayer;
         } else {
             _target = parseInt(_a[0]);
@@ -661,9 +661,9 @@ var drowsepost = drowsepost || {};
         // munokura
 
         if (_a.length > 2) {
-            if ((_a[2] === 'this') || (_a[2] === 'このイベント')) {
+            if ((_a[2] === 'this') || (_a[2] === 'Sự kiện này')) {
                 _target = _s;
-            } else if ((_a[2] === 'player') || (_a[2] === 'プレイヤー')) {
+            } else if ((_a[2] === 'player') || (_a[2] === 'Người chơi')) {
                 _target = $gamePlayer;
             } else {
                 _target = parseInt(_a[2]);

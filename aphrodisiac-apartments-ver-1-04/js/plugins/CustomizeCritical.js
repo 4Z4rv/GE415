@@ -170,7 +170,7 @@
     };
 
     Game_Action.prototype.findCriticalFormula = function() {
-        return PluginManagerEx.findMetaValue(this.item(), ['CC計算式', 'CCFormula']) || param.commonFormula;
+        return PluginManagerEx.findMetaValue(this.item(), ['Công thức CC', 'CCFormula']) || param.commonFormula;
     };
 
     const _Game_Action_itemCri            = Game_Action.prototype.itemCri;
@@ -184,7 +184,7 @@
     };
 
     Game_Action.prototype.judgeCritical = function(target) {
-        const changeValue = PluginManagerEx.findMetaValue(this.item(), ['CC確率変更', 'CCProbChange']);
+        const changeValue = PluginManagerEx.findMetaValue(this.item(), ['Thay đổi tỷ lệ CC', 'CCProbChange']);
         let itemCritical;
         if (changeValue) {
             itemCritical = changeValue / 100;
@@ -192,7 +192,7 @@
             if (this.item().damage.type === 0) {
                 return;
             }
-            const addValue = PluginManagerEx.findMetaValue(this.item(), ['CC確率加算', 'CCProbAdd']);
+            const addValue = PluginManagerEx.findMetaValue(this.item(), ['Cộng thêm tỷ lệ CC', 'CCProbAdd']);
             itemCritical = _Game_Action_itemCri.apply(this, arguments) + (addValue ? addValue / 100 : 0);
         }
         this._criticalQueue.push(Math.random() < itemCritical);
@@ -252,7 +252,7 @@
         BattleManager.judgeCritical(action, targets);
         if (action.isCritical()) {
             this.showCriticalEffect(subject);
-            const animationId = PluginManagerEx.findMetaValue(action.item(), ['CCアニメ', 'CCAnimation']);
+            const animationId = PluginManagerEx.findMetaValue(action.item(), ['Hoạt ảnh CC', 'CCAnimation']);
             if (animationId) {
                 this._noCritialAnimationId = action.item().animationId;
                 action.item().animationId  = animationId;
@@ -284,14 +284,14 @@
     };
 
     Window_BattleLog.prototype.showCriticalEffect = function(subject) {
-        const message = subject.findCriticalEffect(['CCメッセージ', 'CCMessage']) || param.commonMessage;
+        const message = subject.findCriticalEffect(['Thông báo CC', 'CCMessage']) || param.commonMessage;
         if (message) {
             if (param.suppressDefault) {
                 this._suppressCritialMessage = true;
             }
             this.push('addText', message);
         }
-        const animationId = subject.findCriticalEffect(['CC演出', 'CCエフェクト']) || param.commonAnimation;
+        const animationId = subject.findCriticalEffect(['Diễn xuất CC', 'Hiệu ứng CC']) || param.commonAnimation;
         if (animationId > 0 && $dataAnimations[animationId]) {
             this.push('showNormalAnimation', [subject], animationId);
             this.push('waitForAnimation');

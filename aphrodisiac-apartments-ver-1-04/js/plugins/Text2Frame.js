@@ -4176,17 +4176,17 @@
     switch (Laurus.Text2Frame.ExecMode) {
       // for custom plugin command
       case 'IMPORT_MESSAGE_TO_EVENT' :
-      case 'メッセージをイベントにインポート' :
-        addMessage('import message to event. \n/ メッセージをイベントにインポートします。')
+      case 'Nhập thông báo vào sự kiện' :
+        addMessage('import message to event. \n/ Nhập thông báo vào sự kiện.')
         if (args[0]) Laurus.Text2Frame.FileFolder = args[0]
         if (args[1]) Laurus.Text2Frame.FileName = args[1]
         if (args[2]) Laurus.Text2Frame.MapID = args[2]
         if (args[3]) Laurus.Text2Frame.EventID = args[3]
         if (args[4] && (args[4].toLowerCase() === 'true' || args[4].toLowerCase() === 'false')) {
           Laurus.Text2Frame.IsOverwrite = args[4].toLowerCase() === 'true'
-          addWarning('【警告】5番目の引数に上書き判定を設定することは非推奨に')
-          addWarning('なりました。ページIDを設定してください。上書き判定は6番')
-          addWarning('目に設定してください。(警告はオプションでOFFにできます)')
+          addWarning('【Cảnh báo】Việc đặt cờ ghi đè vào tham số thứ 5 đã')
+          addWarning('trở nên không khuyến khích. Hãy đặt ID trang. Cờ ghi đè')
+          addWarning('hãy đặt ở vị trí thứ 6. (Có thể tắt cảnh báo trong tùy chọn)')
         } else if (args[4]) {
           Laurus.Text2Frame.PageID = args[4]
         }
@@ -4198,9 +4198,9 @@
         }
         break
       case 'IMPORT_MESSAGE_TO_CE' :
-      case 'メッセージをコモンイベントにインポート' :
+      case 'Nhập thông báo vào sự kiện chung' :
         if (args.length === 4) {
-          addMessage('import message to common event. \n/ メッセージをコモンイベントにインポートします。')
+          addMessage('import message to common event. \n/ Nhập thông báo vào sự kiện chung.')
           Laurus.Text2Frame.ExecMode = 'IMPORT_MESSAGE_TO_CE'
           Laurus.Text2Frame.FileFolder = args[0]
           Laurus.Text2Frame.FileName = args[1]
@@ -4236,7 +4236,7 @@
       try {
         return fs.readFileSync(filepath, { encoding: 'utf8' })
       } catch (e) {
-        throw new Error('File not found. / ファイルが見つかりません。\n' + filepath)
+        throw new Error('File not found. / Không tìm thấy tệp.\n' + filepath)
       }
     }
 
@@ -4247,12 +4247,12 @@
           return jsondata
         } else {
           throw new Error(
-            'Json syntax error. \nファイルが壊れています。RPG Makerでプロジェクトをセーブし直してください\n' + filepath
+            'Json syntax error. \nTệp đã bị hỏng. Hãy lưu lại dự án bằng RPG Maker.\n' + filepath
           )
         }
       } catch (e) {
         throw new Error(
-          'Json syntax error. \nファイルが壊れています。RPG Makerでプロジェクトをセーブし直してください\n' + filepath
+          'Json syntax error. \nTệp đã bị hỏng. Hãy lưu lại dự án bằng RPG Maker.\n' + filepath
         )
       }
     }
@@ -4263,7 +4263,7 @@
         fs.writeFileSync(filepath, JSON.stringify(jsonData, null, '  '), { encoding: 'utf8' })
       } catch (e) {
         throw new Error(
-          'Save failed. / 保存に失敗しました。\n' + 'ファイルが開いていないか確認してください。\n' + filepath
+          'Save failed. / Lưu thất bại.\n' + 'Hãy kiểm tra xem tệp có đang được mở hay không.\n' + filepath
         )
       }
     }
@@ -4291,49 +4291,49 @@
     const getBackground = function (background) {
       switch (background.toUpperCase()) {
         case 'WINDOW':
-        case 'ウインドウ':
+        case 'Cửa sổ':
           return 0
         case 'DIM':
-        case '暗くする':
-        case '暗く':
+        case 'Làm tối':
+        case 'Tối':
           return 1
         case 'TRANSPARENT':
-        case '透明':
+        case 'Trong suốt':
           return 2
         default:
-          throw new Error('Syntax error. / 文法エラーです。')
+          throw new Error('Syntax error. / Lỗi cú pháp.')
       }
     }
 
     const getWindowPosition = function (windowPosition) {
       switch (windowPosition.toUpperCase()) {
         case 'TOP':
-        case '上':
+        case 'Trên':
           return 0
         case 'MIDDLE':
-        case '中':
+        case 'Giữa':
           return 1
         case 'BOTTOM':
-        case '下':
+        case 'Dưới':
           return 2
         default:
-          throw new Error('Syntax error. / 文法エラーです。')
+          throw new Error('Syntax error. / Lỗi cú pháp.')
       }
     }
 
     const getChoiceWindowPosition = function (windowPosition) {
       switch (windowPosition.toUpperCase()) {
         case 'LEFT':
-        case '左':
+        case 'Trái':
           return 0
         case 'MIDDLE':
-        case '中':
+        case 'Giữa':
           return 1
         case 'RIGHT':
-        case '右':
+        case 'Phải':
           return 2
         default:
-          throw new Error('Syntax error. / 文法エラーです。')
+          throw new Error('Syntax error. / Lỗi cú pháp.')
       }
     }
 
@@ -4410,9 +4410,9 @@
         }
         return { code: 657, indent: 0, parameters: [arg_name + ' = ' + value] }
       } else {
-        throw new Error('Syntax error. / 文法エラーです。' +
+        throw new Error('Syntax error. / Lỗi cú pháp.' +
                         plugin_command_mz_arg +
-                        ' はプラグインコマンドMZの引数として不適切です。')
+                        ' không phù hợp làm tham số của lệnh plugin MZ.')
       }
     }
     const getCommonEventEvent = function (num) {
@@ -4440,7 +4440,7 @@
       if (enable_auto_scroll) {
         switch (enable_auto_scroll.toLowerCase()) {
           case 'on':
-          case 'オン':
+          case 'Bật':
           case 'true':
           case 'no fast forward':
           case '1': {
@@ -4448,7 +4448,7 @@
             break
           }
           case 'off':
-          case 'オフ':
+          case 'Tắt':
           case 'false':
           case '0': {
             scrolling_text.parameters[1] = false
@@ -4637,13 +4637,13 @@
     const getControlSwitch = function (start_pointer, end_pointer, value) {
       switch (value.toLowerCase()) {
         case 'on':
-        case 'オン':
+        case 'Bật':
         case '1':
         case 'true': {
           return { code: 121, indent: 0, parameters: [parseInt(start_pointer), parseInt(end_pointer), 0] }
         }
         case 'off':
-        case 'オフ':
+        case 'Tắt':
         case '0':
         case 'false': {
           return { code: 121, indent: 0, parameters: [parseInt(start_pointer), parseInt(end_pointer), 1] }
@@ -4705,29 +4705,29 @@
           operand_arg1 = operand_arg1.toLowerCase()
           switch (operand_arg1) {
             case 'item':
-            case 'アイテム':
+            case 'Vật phẩm':
               parameters.push(0)
               parameters.push(parseInt(operand_arg2))
               parameters.push(0)
               break
             case 'weapon':
-            case '武器':
+            case 'Vũ khí':
               parameters.push(1)
               parameters.push(parseInt(operand_arg2))
               parameters.push(0)
               break
             case 'armor':
-            case '防具':
+            case 'Giáp':
               parameters.push(2)
               parameters.push(parseInt(operand_arg2))
               parameters.push(0)
               break
             case 'actor':
-            case 'アクター':
+            case 'Nhân vật':
             case 'enemy':
-            case '敵キャラ':
-            case 'エネミー':{
-              if (operand_arg1 === 'actor' || operand_arg1 === 'アクター') {
+            case 'Kẻ địch':
+            case 'Enemy':{
+              if (operand_arg1 === 'actor' || operand_arg1 === 'Nhân vật') {
                 parameters.push(3)
               } else {
                 parameters.push(4)
@@ -4735,12 +4735,12 @@
               parameters.push(parseInt(operand_arg2))
               switch (operand_arg3.toLowerCase()) {
                 case 'level':
-                case 'レベル': {
+                case 'Cấp độ': {
                   parameters.push(0)
                   break
                 }
                 case 'exp':
-                case '経験値': {
+                case 'Điểm kinh nghiệm': {
                   parameters.push(1)
                   break
                 }
@@ -4753,42 +4753,42 @@
                   break
                 }
                 case 'maxhp':
-                case '最大hp': {
+                case 'HP tối đa': {
                   parameters.push(4)
                   break
                 }
                 case 'maxmp':
-                case '最大mp': {
+                case 'MP tối đa': {
                   parameters.push(5)
                   break
                 }
                 case 'attack':
-                case '攻撃力': {
+                case 'Sức tấn công': {
                   parameters.push(6)
                   break
                 }
                 case 'defense':
-                case '防御力': {
+                case 'Sức phòng thủ': {
                   parameters.push(7)
                   break
                 }
                 case 'm.attack':
-                case '魔法攻撃力': {
+                case 'Sức tấn công phép': {
                   parameters.push(8)
                   break
                 }
                 case 'm.defense':
-                case '魔法防御力': {
+                case 'Sức phòng thủ phép': {
                   parameters.push(9)
                   break
                 }
                 case 'agility':
-                case '敏捷性': {
+                case 'Nhanh nhẹn': {
                   parameters.push(10)
                   break
                 }
                 case 'luck':
-                case '運': {
+                case 'May mắn': {
                   parameters.push(11)
                   break
                 }
@@ -4797,7 +4797,7 @@
                   break
                 }
               }
-              if (operand_arg1 === 'enemy' || operand_arg1 === '敵キャラ' || operand_arg1 === 'エネミー') {
+              if (operand_arg1 === 'enemy' || operand_arg1 === 'Kẻ địch' || operand_arg1 === 'Enemy') {
                 let value = parameters.pop()
                 let key = parameters.pop()
                 value = value - 2
@@ -4808,17 +4808,17 @@
               break
             }
             case 'character':
-            case 'キャラクター':
+            case 'Nhân vật':
               parameters.push(5)
               switch (operand_arg2.toLowerCase()) {
                 case 'player':
-                case 'プレイヤー':
+                case 'Người chơi':
                 case '-1': {
                   parameters.push(-1)
                   break
                 }
                 case 'thisevent':
-                case 'このイベント':
+                case 'Sự kiện này':
                 case '0': {
                   parameters.push(0)
                   break
@@ -4830,27 +4830,27 @@
               }
               switch (operand_arg3.toLowerCase()) {
                 case 'mapx':
-                case 'マップx': {
+                case 'Bản đồ X': {
                   parameters.push(0)
                   break
                 }
                 case 'mapy':
-                case 'マップy': {
+                case 'Bản đồ Y': {
                   parameters.push(1)
                   break
                 }
                 case 'direction':
-                case '方向': {
+                case 'Hướng': {
                   parameters.push(2)
                   break
                 }
                 case 'screenx':
-                case '画面x': {
+                case 'Màn hình X': {
                   parameters.push(3)
                   break
                 }
                 case 'screeny':
-                case '画面y': {
+                case 'Màn hình Y': {
                   parameters.push(4)
                   break
                 }
@@ -4861,7 +4861,7 @@
               }
               break
             case 'party':
-            case 'パーティ':
+            case 'Đội hình':
               parameters.push(6)
               parameters.push(parseInt(operand_arg2) - 1)
               parameters.push(0)
@@ -4870,52 +4870,52 @@
               parameters.push(7)
               switch (operand_arg2.toLowerCase()) {
                 case 'mapid':
-                case 'マップid': {
+                case 'ID bản đồ': {
                   parameters.push(0)
                   break
                 }
                 case 'partymembers':
-                case 'パーティ人数': {
+                case 'Số thành viên đội': {
                   parameters.push(1)
                   break
                 }
                 case 'gold':
-                case '所持金': {
+                case 'Tiền sở hữu': {
                   parameters.push(2)
                   break
                 }
                 case 'steps':
-                case '歩数': {
+                case 'Số bước': {
                   parameters.push(3)
                   break
                 }
                 case 'playtime':
-                case 'プレイ時間': {
+                case 'Thời gian chơi': {
                   parameters.push(4)
                   break
                 }
                 case 'timer':
-                case 'タイマー': {
+                case 'Hẹn giờ': {
                   parameters.push(5)
                   break
                 }
                 case 'savecount':
-                case 'セーブ回数': {
+                case 'Số lần lưu': {
                   parameters.push(6)
                   break
                 }
                 case 'battlecount':
-                case '戦闘回数': {
+                case 'Số lần chiến đấu': {
                   parameters.push(7)
                   break
                 }
                 case 'wincount':
-                case '勝利回数': {
+                case 'Số lần thắng': {
                   parameters.push(8)
                   break
                 }
                 case 'escapecount':
-                case '逃走回数': {
+                case 'Số lần chạy trốn': {
                   parameters.push(9)
                   break
                 }
@@ -4927,41 +4927,41 @@
               parameters.push(0)
               break
             case 'last':
-            case '直前':
+            case 'Ngay trước':
               parameters.push(8)
               switch (operand_arg2.toLowerCase()) {
                 case 'last used skill id':
-                case '直前に使用したスキルのid':
+                case 'ID kỹ năng vừa dùng':
                 case 'used skill id': {
                   parameters.push(0)
                   break
                 }
                 case 'last used item id':
-                case '直前に使用したアイテムのid':
+                case 'ID vật phẩm vừa dùng':
                 case 'used item id': {
                   parameters.push(1)
                   break
                 }
                 case 'last actor id to act':
-                case '直前に行動したアクターのid':
+                case 'ID nhân vật vừa hành động':
                 case 'actor id to act': {
                   parameters.push(2)
                   break
                 }
                 case 'last enemy index to act':
-                case '直前に行動した敵キャラのインデックス':
+                case 'Chỉ số kẻ địch vừa hành động':
                 case 'enemy index to act': {
                   parameters.push(3)
                   break
                 }
                 case 'last target actor id':
-                case '直前に対象となったアクターのid':
+                case 'ID nhân vật vừa bị nhắm':
                 case 'target actor id': {
                   parameters.push(4)
                   break
                 }
                 case 'last target enemy index':
-                case '直前に対象となった敵キャラのインデックス':
+                case 'Chỉ số kẻ địch vừa bị nhắm':
                 case 'target enemy index': {
                   parameters.push(5)
                   break
@@ -4994,13 +4994,13 @@
     const getControlSelfSwitch = function (target, value) {
       switch (value.toLowerCase()) {
         case 'on':
-        case 'オン':
+        case 'Bật':
         case '1':
         case 'true': {
           return { code: 123, indent: 0, parameters: [target.toUpperCase(), 0] }
         }
         case 'off':
-        case 'オフ':
+        case 'Tắt':
         case '0':
         case 'false': {
           return { code: 123, indent: 0, parameters: [target.toUpperCase(), 1] }
@@ -5013,13 +5013,13 @@
     const getControlTimer = function (operation, sec) {
       switch (operation.toLowerCase()) {
         case 'start':
-        case '始動':
-        case 'スタート': {
+        case 'Khởi động':
+        case 'Bắt đầu': {
           return { code: 124, indent: 0, parameters: [0, parseInt(sec)] }
         }
         case 'stop':
-        case '停止':
-        case 'ストップ': {
+        case 'Dừng':
+        case 'Ngưng': {
           return { code: 124, indent: 0, parameters: [1, parseInt(sec)] }
         }
         default:
@@ -5135,9 +5135,9 @@
         const values = option[2].slice(1, -1).split('][') || ''
         switch (key.toLowerCase()) {
           case 'position':
-          case '位置': {
+          case 'Vị trí': {
             const origin = values[0] || 'Upper Left'
-            if (origin.toLowerCase() === 'center' || origin === '中央') {
+            if (origin.toLowerCase() === 'center' || origin === 'Giữa') {
               out.origin = 1
             }
             const constant_regexp = /^-?[0-9]+$/
@@ -5167,13 +5167,13 @@
             break
           }
           case 'scale':
-          case '拡大率': {
+          case 'Tỷ lệ phóng to': {
             out.width = getValidNumberOrDefault(values[0], 100)
             out.height = getValidNumberOrDefault(values[1], 100)
             break
           }
           case 'blend':
-          case '合成': {
+          case 'Hòa trộn': {
             out.opacity = getValidNumberOrDefault(values[0], 255)
             out.blend_mode =
               {
@@ -5189,7 +5189,7 @@
             break
           }
           case 'duration':
-          case '時間': {
+          case 'Thời gian': {
             out.duration = getValidNumberOrDefault(values[0], 60)
             if (typeof (values[1]) === 'undefined' || values[1] === '') {
               out.wait = false
@@ -5197,12 +5197,12 @@
             break
           }
           case 'colortone':
-          case '色調':
+          case 'Tông màu':
           case 'ct': {
             const firstValue = values[0].toLowerCase() || 0
             switch (firstValue) {
               case 'normal':
-              case '通常': {
+              case 'Bình thường': {
                 out.red = 0
                 out.green = 0
                 out.blue = 0
@@ -5210,7 +5210,7 @@
                 break
               }
               case 'dark':
-              case 'ダーク': {
+              case 'Tối': {
                 out.red = -68
                 out.green = -68
                 out.blue = -68
@@ -5218,7 +5218,7 @@
                 break
               }
               case 'sepia':
-              case 'セピア': {
+              case 'Nâu đỏ': {
                 out.red = 34
                 out.green = -34
                 out.blue = -68
@@ -5226,7 +5226,7 @@
                 break
               }
               case 'sunset':
-              case '夕暮れ': {
+              case 'Hoàng hôn': {
                 out.red = 68
                 out.green = -34
                 out.blue = -34
@@ -5234,7 +5234,7 @@
                 break
               }
               case 'night':
-              case '夜': {
+              case 'Ban đêm': {
                 out.red = -68
                 out.green = -68
                 out.blue = 0
@@ -5252,7 +5252,7 @@
             break
           }
           case 'easing':
-          case 'イージング': {
+          case 'Giảm tốc': {
             const easingMode = values[0].toLowerCase() || 'inear'
             out.easing = {
               'constant speed': 0,
@@ -5455,9 +5455,9 @@
       enemyId = Math.max(Number(enemyId) || 1, 1) - 1
       const condition = (params[0] || 'appeared').toLowerCase()
       const state_id = Math.max(Number(params[1]) || 1, 1)
-      if (condition === 'appeared' || condition === '出現している') {
+      if (condition === 'appeared' || condition === 'Đang xuất hiện') {
         return [5, enemyId, 0]
-      } else if (condition === 'state' || condition === 'ステート') {
+      } else if (condition === 'state' || condition === 'Trạng thái') {
         return [5, enemyId, 1, state_id]
       } else {
         return [5, enemyId, 0]
@@ -5582,7 +5582,7 @@
       const mode_value = (target[2] || '').replace(/[[\]]/g, '')
       switch (mode.toLowerCase()) {
         case 'script':
-        case 'スクリプト':
+        case 'Script':
         case 'sc':
           break
         default:
@@ -5591,76 +5591,76 @@
       }
       switch (mode.toLowerCase()) {
         case 'switches':
-        case 'スイッチ':
+        case 'Công tắc':
         case 'sw': {
           out.parameters = getIfSwitchParameters(mode_value, params)
           break
         }
         case 'variables':
-        case '変数':
+        case 'Biến':
         case 'v': {
           out.parameters = getIfVariableParameters(mode_value, params)
           break
         }
         case 'selfswitches':
-        case 'セルフスイッチ':
+        case 'Công tắc tự thân':
         case 'ssw': {
           out.parameters = getIfSelfSwitchParameters(mode_value, params)
           break
         }
         case 'timer':
-        case 'タイマー': {
+        case 'Hẹn giờ': {
           out.parameters = getIfTimerParameters(params)
           break
         }
         case 'actors':
-        case 'アクター': {
+        case 'Nhân vật': {
           out.parameters = getIfActorParameters(mode_value, params)
           break
         }
         case 'enemies':
-        case '敵キャラ':
-        case 'エネミー': {
+        case 'Kẻ địch':
+        case 'Enemy': {
           out.parameters = getIfEnemyParameters(mode_value, params)
           break
         }
         case 'characters':
-        case 'キャラクター': {
+        case 'Nhân vật': {
           out.parameters = getIfCharacterParameters(mode_value, params)
           break
         }
         case 'vehicle':
-        case '乗り物': {
+        case 'Phương tiện': {
           out.parameters = getIfVehicleParameters(params)
           break
         }
         case 'gold':
-        case 'お金': {
+        case 'Tiền': {
           out.parameters = getIfGoldParameters(params)
           break
         }
         case 'items':
-        case 'アイテム': {
+        case 'Vật phẩm': {
           out.parameters = getIfItemParameters(mode_value)
           break
         }
         case 'weapons':
-        case '武器': {
+        case 'Vũ khí': {
           out.parameters = getIfWeaponParameters(mode_value, params)
           break
         }
         case 'armors':
-        case '防具': {
+        case 'Giáp': {
           out.parameters = getIfArmorParameters(mode_value, params)
           break
         }
         case 'button':
-        case 'ボタン': {
+        case 'Nút': {
           out.parameters = getIfButtonParameters(params)
           break
         }
         case 'script':
-        case 'スクリプト':
+        case 'Script':
         case 'sc': {
           out.parameters = getIfScriptParameters(params)
           break
@@ -5713,22 +5713,22 @@
       let item_type_num = 1
       switch (item_type.trim().toLowerCase()) {
         case 'Regular Item'.toLowerCase():
-        case '通常アイテム'.toLowerCase(): {
+        case 'Vật phẩm thường'.toLowerCase(): {
           item_type_num = 1
           break
         }
         case 'Key Item'.toLowerCase():
-        case '大事なもの'.toLowerCase(): {
+        case 'Vật quan trọng'.toLowerCase(): {
           item_type_num = 2
           break
         }
         case 'Hidden Item A'.toLowerCase():
-        case '隠しアイテムA'.toLowerCase(): {
+        case 'Vật phẩm ẩn A'.toLowerCase(): {
           item_type_num = 3
           break
         }
         case 'Hidden Item B'.toLowerCase():
-        case '隠しアイテムB'.toLowerCase(): {
+        case 'Vật phẩm ẩn B'.toLowerCase(): {
           item_type_num = 4
           break
         }
@@ -6659,7 +6659,7 @@
           event_command_list.push(pcemz)
           pcz_args.map(arg => event_command_list.push(getPluginCommandMzParamsComment(arg)))
         } else {
-          throw new Error('Syntax error. / 文法エラーです。' +
+          throw new Error('Syntax error. / Lỗi cú pháp.' +
                           text.replace(/</g, '  ').replace(/>/g, '  '))
         }
         return event_command_list
@@ -6672,11 +6672,11 @@
           return [getCommonEventEvent(event_num)]
         } else {
           throw new Error(
-            'Syntax error. / 文法エラーです。' +
+            'Syntax error. / Lỗi cú pháp.' +
               common_event[1] +
               ' is not number. / ' +
               common_event[1] +
-              'は整数ではありません'
+              ' không phải là số nguyên'
           )
         }
       }
@@ -6688,11 +6688,11 @@
           return [getWaitEvent(wait_num)]
         } else {
           throw new Error(
-            'Syntax error. / 文法エラーです。' +
+            'Syntax error. / Lỗi cú pháp.' +
               common_event[1] +
               ' is not number. / ' +
               common_event[1] +
-              'は整数ではありません'
+              ' không phải là số nguyên'
           )
         }
       }
@@ -6732,7 +6732,7 @@
           if (Number(params[3]) || Number(params[3]) === 0) {
             pan = Number(params[3])
           }
-          if (name.toUpperCase() === 'NONE' || name === 'なし') {
+          if (name.toUpperCase() === 'NONE' || name === 'Không') {
             return [getPlayBgmEvent('', volume, pitch, pan)]
           } else {
             return [getPlayBgmEvent(name, volume, pitch, pan)]
@@ -6782,7 +6782,7 @@
           if (Number(params[3]) || Number(params[3]) === 0) {
             pan = Number(params[3])
           }
-          if (name.toUpperCase() === 'NONE' || name === 'なし') {
+          if (name.toUpperCase() === 'NONE' || name === 'Không') {
             return [getChangeBattleBgmEvent('', volume, pitch, pan)]
           } else {
             return [getChangeBattleBgmEvent(name, volume, pitch, pan)]
@@ -6815,7 +6815,7 @@
           if (Number(params[3]) || Number(params[3]) === 0) {
             pan = Number(params[3])
           }
-          if (name.toUpperCase() === 'NONE' || name === 'なし') {
+          if (name.toUpperCase() === 'NONE' || name === 'Không') {
             return [getPlayBgsEvent('', volume, pitch, pan)]
           } else {
             return [getPlayBgsEvent(name, volume, pitch, pan)]
@@ -6855,7 +6855,7 @@
           if (Number(params[3]) || Number(params[3]) === 0) {
             pan = Number(params[3])
           }
-          if (name.toUpperCase() === 'NONE' || name === 'なし') {
+          if (name.toUpperCase() === 'NONE' || name === 'Không') {
             return [getPlaySeEvent('', volume, pitch, pan)]
           } else {
             return [getPlaySeEvent(name, volume, pitch, pan)]
@@ -6893,7 +6893,7 @@
           if (Number(params[3]) || Number(params[3]) === 0) {
             pan = Number(params[3])
           }
-          if (name.toUpperCase() === 'NONE' || name === 'なし') {
+          if (name.toUpperCase() === 'NONE' || name === 'Không') {
             return [getPlayMeEvent('', volume, pitch, pan)]
           } else {
             return [getPlayMeEvent(name, volume, pitch, pan)]
@@ -6905,49 +6905,49 @@
       const num_char_regex = '\\w\u30a0-\u30ff\u3040-\u309f\u3005-\u3006\u30e0-\u9fcf'
       // const control_variable_arg_regex = `[${num_char_regex}\\[\\]\\.\\-]+`;
       const control_variable_arg_regex = '.+'
-      const set_operation_list = ['set', '代入', '=']
+      const set_operation_list = ['set', 'Gán', '=']
       const set_reg_list = set_operation_list.map(
         (x) => `<${x} *: *(\\d+\\-?\\d*) *, *(${control_variable_arg_regex}) *>`
       )
       const set = text.match(new RegExp(set_reg_list.join('|'), 'i'))
 
-      const add_operation_list = ['add', '加算', '\\+']
+      const add_operation_list = ['add', 'Cộng', '\\+']
       const add_reg_list = add_operation_list.map(
         (x) => `<${x} *: *(\\d+\\-?\\d*) *, *(${control_variable_arg_regex}) *>`
       )
       const add = text.match(new RegExp(add_reg_list.join('|'), 'i'))
 
-      const sub_operation_list = ['sub', '減算', '-']
+      const sub_operation_list = ['sub', 'Trừ', '-']
       const sub_reg_list = sub_operation_list.map(
         (x) => `<${x} *: *(\\d+\\-?\\d*) *, *(${control_variable_arg_regex}) *>`
       )
       const sub = text.match(new RegExp(sub_reg_list.join('|'), 'i'))
 
-      const mul_operation_list = ['mul', '乗算', '\\*']
+      const mul_operation_list = ['mul', 'Nhân', '\\*']
       const mul_reg_list = mul_operation_list.map(
         (x) => `<${x} *: *(\\d+\\-?\\d*) *, *(${control_variable_arg_regex}) *>`
       )
       const mul = text.match(new RegExp(mul_reg_list.join('|'), 'i'))
 
-      const div_operation_list = ['div', '除算', '\\/']
+      const div_operation_list = ['div', 'Chia', '\\/']
       const div_reg_list = div_operation_list.map(
         (x) => `<${x} *: *(\\d+\\-?\\d*) *, *(${control_variable_arg_regex}) *>`
       )
       const div = text.match(new RegExp(div_reg_list.join('|'), 'i'))
 
-      const mod_operation_list = ['mod', '剰余', '\\%']
+      const mod_operation_list = ['mod', 'Chia lấy dư', '\\%']
       const mod_reg_list = mod_operation_list.map(
         (x) => `<${x} *: *(\\d+\\-?\\d*) *, *(${control_variable_arg_regex}) *>`
       )
       const mod = text.match(new RegExp(mod_reg_list.join('|'), 'i'))
 
-      const switch_operation_list = ['sw', 'switch', 'スイッチ']
+      const switch_operation_list = ['sw', 'switch', 'Công tắc']
       const switch_reg_list = switch_operation_list.map(
         (x) => `<${x} *: *(\\d+\\-?\\d*) *, *(${control_variable_arg_regex}) *>`
       )
       const switch_tag = text.match(new RegExp(switch_reg_list.join('|'), 'i'))
 
-      const self_switch_operation_list = ['ssw', 'selfswitch', 'セルフスイッチ']
+      const self_switch_operation_list = ['ssw', 'selfswitch', 'Công tắc tự thân']
       const self_switch_reg_list = self_switch_operation_list.map(
         (x) => `<${x} *: *([abcd]) *, *(${control_variable_arg_regex}) *>`
       )
@@ -6975,7 +6975,7 @@
           start_pointer = num
           end_pointer = num
         } else {
-          throw new Error('Syntax error. / 文法エラーです。')
+          throw new Error('Syntax error. / Lỗi cú pháp.')
         }
 
         if (operator === 'switch') {
@@ -7007,7 +7007,7 @@
             parseInt(random_range2)
           )
         }
-        const gamedata_operation_list = ['gd', 'gamedata', 'ゲームデータ']
+        const gamedata_operation_list = ['gd', 'gamedata', 'Dữ liệu game']
         const gamedata_reg_list = gamedata_operation_list.map((x) => `(${x})(${control_variable_arg_regex})`)
         const gamedata = operand2.match(new RegExp(gamedata_reg_list.join('|'), 'i'))
         if (gamedata) {
@@ -7017,25 +7017,25 @@
             const gamedata_key = gamedata_key_match[1]
             switch (gamedata_key.toLowerCase()) {
               case 'mapid':
-              case 'マップid':
+              case 'ID bản đồ':
               case 'partymembers':
-              case 'パーティ人数':
+              case 'Số thành viên đội':
               case 'gold':
-              case '所持金':
+              case 'Tiền sở hữu':
               case 'steps':
-              case '歩数':
+              case 'Số bước':
               case 'playtime':
-              case 'プレイ時間':
+              case 'Thời gian chơi':
               case 'timer':
-              case 'タイマー':
+              case 'Hẹn giờ':
               case 'savecount':
-              case 'セーブ回数':
+              case 'Số lần lưu':
               case 'battlecount':
-              case '戦闘回数':
+              case 'Số lần chiến đấu':
               case 'wincount':
-              case '勝利回数':
+              case 'Số lần thắng':
               case 'escapecount':
-              case '逃走回数': {
+              case 'Số lần chạy trốn': {
                 return getControlValiable(
                   operator,
                   start_pointer,
@@ -7048,13 +7048,13 @@
               }
 
               case 'item':
-              case 'アイテム':
+              case 'Vật phẩm':
               case 'weapon':
-              case '武器':
+              case 'Vũ khí':
               case 'armor':
-              case '防具':
+              case 'Giáp':
               case 'party':
-              case 'パーティ': {
+              case 'Đội hình': {
                 const args = func.match(new RegExp(`\\[[${num_char_regex}]+\\]\\[([${num_char_regex}]+)\\]`, 'i'))
                 if (args) {
                   const arg1 = args[1]
@@ -7070,7 +7070,7 @@
                 break
               }
               case 'last':
-              case '直前': {
+              case 'Ngay trước': {
                 const args = func.match(new RegExp(`\\[[${num_char_regex}]+\\]\\[([${num_char_regex} ]+)\\]`, 'i'))
                 if (args) {
                   const arg1 = args[1]
@@ -7086,12 +7086,12 @@
                 break
               }
               case 'actor':
-              case 'アクター':
+              case 'Nhân vật':
               case 'enemy':
-              case '敵キャラ':
-              case 'エネミー':
+              case 'Kẻ địch':
+              case 'Enemy':
               case 'character':
-              case 'キャラクター': {
+              case 'Nhân vật': {
                 const args = func.match(
                   new RegExp(
                     `\\[[${num_char_regex}]+\\]\\[([${num_char_regex}\\-]+)\\]\\[([${num_char_regex}\\.]+)\\]`,
@@ -7182,9 +7182,9 @@
       }
 
       /// timer control
-      const timer_start_reg_list = ['timer', 'タイマー'].map((x) => `<${x} *: *(.+) *, *(\\d+), *(\\d+) *>`)
+      const timer_start_reg_list = ['timer', 'Hẹn giờ'].map((x) => `<${x} *: *(.+) *, *(\\d+), *(\\d+) *>`)
       const timer_start = text.match(new RegExp(timer_start_reg_list.join('|'), 'i'))
-      const timer_stop_reg_list = ['timer', 'タイマー'].map((x) => `<${x} *: *(.+) *>`)
+      const timer_stop_reg_list = ['timer', 'Hẹn giờ'].map((x) => `<${x} *: *(.+) *>`)
       const timer_stop = text.match(new RegExp(timer_stop_reg_list.join('|'), 'i'))
 
       if (timer_start) {
@@ -7209,7 +7209,7 @@
           return [getShowPicture(pic_no, name, options)]
         } else {
           console.error(text)
-          throw new Error('Syntax error. / 文法エラーです。' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
 
@@ -7222,7 +7222,7 @@
           return [getMovePicture(pic_no, options)]
         } else {
           console.error(text)
-          throw new Error('Syntax error. / 文法エラーです。' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
 
@@ -7242,7 +7242,7 @@
           return [getTintPicture(pic_no, options)]
         } else {
           console.error(text)
-          throw new Error('Syntax error. / 文法エラーです。' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
 
@@ -7261,7 +7261,7 @@
           return [getConditionalBranch(target, params)]
         } else {
           console.error(text)
-          throw new Error('Syntax error. / 文法エラーです。' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
 
@@ -7362,15 +7362,15 @@
           /* eslint-enable no-empty */
           switch (p.toLowerCase()) {
             case 'branch':
-            case '分岐':
+            case 'Rẽ nhánh':
               default_cancel = -2
               return
             case 'disallow':
-            case '禁止':
+            case 'Cấm':
               default_cancel = -1
               return
             case 'none':
-            case 'なし':
+            case 'Không':
               default_choice = -1
               exist_default_choice = true
               return
@@ -7413,7 +7413,7 @@
           text = text.replace(face[0], '')
         } else {
           console.error(text)
-          throw new Error('Syntax error. / 文法エラーです。' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
 
@@ -7426,7 +7426,7 @@
           frame_param.parameters[2] = getBackground(background[1])
         } catch (e) {
           console.error(text)
-          throw new Error('Syntax error. / 文法エラーです。' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
         text = text.replace(background[0], '')
       }
@@ -7440,7 +7440,7 @@
           frame_param.parameters[3] = getWindowPosition(window_position[1])
         } catch (e) {
           console.error(text)
-          throw new Error('Syntax error. / 文法エラーです。' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
         text = text.replace(window_position[0], '')
       }
@@ -7469,130 +7469,130 @@
       const variable_regexp = /(?:variables|v|変数)\[([0-9]+)\]/i
       const actor_regexp = /(?:actors|v|アクター)\[([0-9]+)\]/i
       // オペレーション(操作)リスト
-      const operationIncreaseList = ['increase', '+', '増やす']
-      const operationDecreaseList = ['decrease', '-', '減らす']
-      const operationAddList = ['add', '+', '加える', '付加']
-      const operationRemoveList = ['remove', '-', '外す', '解除']
-      const operationLearnList = ['learn', '+', '覚える']
-      const operationForgetList = ['forget', '-', '忘れる']
+      const operationIncreaseList = ['increase', '+', 'Tăng']
+      const operationDecreaseList = ['decrease', '-', 'Giảm']
+      const operationAddList = ['add', '+', 'Thêm vào', 'Gán thêm']
+      const operationRemoveList = ['remove', '-', 'Bỏ ra', 'Giải trừ']
+      const operationLearnList = ['learn', '+', 'Ghi nhớ']
+      const operationForgetList = ['forget', '-', 'Quên']
       // 場所/Location
-      const locationDirectList = ['direct', '0', '直接指定']
-      const locationEventVariablesList = ['withvariables', '変数で指定']
-      const locationExchangeList = ['exchange', '2', '交換']
-      const troopRandomEncountList = ['random', '2', 'ランダム']
-      const locationDesignationList = ['character', '2', 'キャラクターで指定', 'キャラクター']
-      const directionRetainList = ['retain', '0', 'そのまま']
-      const directionDownList = ['down', '2', '下']
-      const directionLeftList = ['left', '4', '左']
-      const directionRightList = ['right', '6', '右']
-      const directionUpList = ['up', '8', '上']
-      const fadeBlackList = ['black', '0', '黒']
-      const fadeWhiteList = ['white', '1', '白']
-      const fadeNoneList = ['none', '2', 'なし']
-      const vehicleBoatList = ['boat', '0', '小型船']
-      const vehicleShipList = ['ship', '1', '大型船']
-      const vehicleAirshipList = ['airship', '2', '飛行船']
-      const speedX8SlowerList = ['x8 slower', '1', '1/8倍速']
-      const speedX4SlowerList = ['x4 slower', '2', '1/4倍速']
-      const speedX2SlowerList = ['x2 slower', '3', '1/2倍速']
-      const speedNormalList = ['normal', '4', '標準速']
-      const speedX2FasterList = ['x2 faster', '5', '2倍速']
-      const speedX4FasterList = ['x4 faster', '6', '4倍速']
-      const infoTypeTerrainTagList = ['terrain tag', '0', '地形タグ']
-      const infoTypeEventIdList = ['event id', '1', 'イベントid']
-      const infoTypeLayer1List = ['layer 1', '2', 'レイヤー１']
-      const infoTypeLayer2List = ['layer 2', '3', 'レイヤー２']
-      const infoTypeLayer3List = ['layer 3', '4', 'レイヤー３']
-      const infoTypeLayer4List = ['layer 4', '5', 'レイヤー４']
-      const infoTypeRegionIdList = ['region id', '6', 'リージョンid']
-      const frequencyLowestList = ['lowest', '1', '最低']
-      const frequencyLowerList = ['lower', '2', '低']
-      const frequencynormalList = ['normal', '3', '標準']
-      const frequencyHigherList = ['higher', '4', '高']
-      const frequencyHighestList = ['highest', '5', '最高']
-      const blendModeNormalList = ['normal', '0', '通常']
-      const blendModeAdditiveList = ['additive', '1', '加算']
-      const blendModeMultiplyList = ['multiply', '2', '乗算']
-      const blendModeScreenList = ['screen', '3', 'スクリーン']
+      const locationDirectList = ['direct', '0', 'Chỉ định trực tiếp']
+      const locationEventVariablesList = ['withvariables', 'Chỉ định bằng biến']
+      const locationExchangeList = ['exchange', '2', 'Trao đổi']
+      const troopRandomEncountList = ['random', '2', 'Ngẫu nhiên']
+      const locationDesignationList = ['character', '2', 'Chỉ định bằng nhân vật', 'Nhân vật']
+      const directionRetainList = ['retain', '0', 'Giữ nguyên']
+      const directionDownList = ['down', '2', 'Xuống']
+      const directionLeftList = ['left', '4', 'Trái']
+      const directionRightList = ['right', '6', 'Phải']
+      const directionUpList = ['up', '8', 'Lên']
+      const fadeBlackList = ['black', '0', 'Đen']
+      const fadeWhiteList = ['white', '1', 'Trắng']
+      const fadeNoneList = ['none', '2', 'Không']
+      const vehicleBoatList = ['boat', '0', 'Thuyền nhỏ']
+      const vehicleShipList = ['ship', '1', 'Thuyền lớn']
+      const vehicleAirshipList = ['airship', '2', 'Khinh khí cầu']
+      const speedX8SlowerList = ['x8 slower', '1', 'Tốc độ 1/8']
+      const speedX4SlowerList = ['x4 slower', '2', 'Tốc độ 1/4']
+      const speedX2SlowerList = ['x2 slower', '3', 'Tốc độ 1/2']
+      const speedNormalList = ['normal', '4', 'Tốc độ chuẩn']
+      const speedX2FasterList = ['x2 faster', '5', 'Tốc độ x2']
+      const speedX4FasterList = ['x4 faster', '6', 'Tốc độ x4']
+      const infoTypeTerrainTagList = ['terrain tag', '0', 'Tag địa hình']
+      const infoTypeEventIdList = ['event id', '1', 'ID sự kiện']
+      const infoTypeLayer1List = ['layer 1', '2', 'Lớp 1']
+      const infoTypeLayer2List = ['layer 2', '3', 'Lớp 2']
+      const infoTypeLayer3List = ['layer 3', '4', 'Lớp 3']
+      const infoTypeLayer4List = ['layer 4', '5', 'Lớp 4']
+      const infoTypeRegionIdList = ['region id', '6', 'ID vùng']
+      const frequencyLowestList = ['lowest', '1', 'Thấp nhất']
+      const frequencyLowerList = ['lower', '2', 'Thấp']
+      const frequencynormalList = ['normal', '3', 'Tiêu chuẩn']
+      const frequencyHigherList = ['higher', '4', 'Cao']
+      const frequencyHighestList = ['highest', '5', 'Cao nhất']
+      const blendModeNormalList = ['normal', '0', 'Bình thường']
+      const blendModeAdditiveList = ['additive', '1', 'Cộng thêm']
+      const blendModeMultiplyList = ['multiply', '2', 'Nhân']
+      const blendModeScreenList = ['screen', '3', 'Màn hình']
       // 能力値
-      const actorMaxHpList = ['maxhp', '0', '最大hp']
-      const actorMaxMpList = ['maxmp', '1', '最大mp']
-      const actorAttackList = ['attack', '2', '攻撃力']
-      const actorDefenseList = ['defense', '3', '防御力']
-      const actorMAttackList = ['m.attack', '4', '魔法力']
-      const actorMDefenseList = ['m.defense', '5', '魔法防御']
-      const actorAgilityList = ['agility', '6', '敏捷性']
-      const actorLuckList = ['luck', '7', '運']
+      const actorMaxHpList = ['maxhp', '0', 'HP tối đa']
+      const actorMaxMpList = ['maxmp', '1', 'MP tối đa']
+      const actorAttackList = ['attack', '2', 'Sức tấn công']
+      const actorDefenseList = ['defense', '3', 'Sức phòng thủ']
+      const actorMAttackList = ['m.attack', '4', 'Sức phép']
+      const actorMDefenseList = ['m.defense', '5', 'Phòng phép']
+      const actorAgilityList = ['agility', '6', 'Nhanh nhẹn']
+      const actorLuckList = ['luck', '7', 'May mắn']
       // 装備
-      const equipmentItemList = ['none', 'なし', '0']
+      const equipmentItemList = ['none', 'Không', '0']
 
       // キャラクター
-      const characterPlayerList = ['player', '-1', 'プレイヤー']
-      const characterThisEventList = ['this event', '0', 'このイベント']
-      const balloonIconExclamationList = ['exclamation', '1', 'びっくり']
-      const balloonIconQuestionList = ['question', '2', 'はてな']
-      const balloonIconMusicNoteList = ['music note', '3', '音符']
-      const balloonIconHeartList = ['heart', '4', 'ハート']
-      const balloonIconAngerList = ['anger', '5', '怒り']
-      const balloonIconSweatList = ['sweat', '6', '汗']
-      const balloonIconFlustrationList = ['flustration', 'cobweb', '7', 'くしゃくしゃ']
-      const balloonIconSilenceList = ['silence', '8', '沈黙']
-      const balloonIconLightBulbList = ['light bulb', '9', '電球']
+      const characterPlayerList = ['player', '-1', 'Người chơi']
+      const characterThisEventList = ['this event', '0', 'Sự kiện này']
+      const balloonIconExclamationList = ['exclamation', '1', 'Giật mình']
+      const balloonIconQuestionList = ['question', '2', 'Dấu hỏi']
+      const balloonIconMusicNoteList = ['music note', '3', 'Nốt nhạc']
+      const balloonIconHeartList = ['heart', '4', 'Trái tim']
+      const balloonIconAngerList = ['anger', '5', 'Giận']
+      const balloonIconSweatList = ['sweat', '6', 'Mồ hôi']
+      const balloonIconFlustrationList = ['flustration', 'cobweb', '7', 'Rối bù']
+      const balloonIconSilenceList = ['silence', '8', 'Im lặng']
+      const balloonIconLightBulbList = ['light bulb', '9', 'Bóng đèn']
       const balloonIconZzzList = ['zzz', '10', 'zzz']
-      const balloonIconUserDefined1List = ['user-defined1', '11', 'ユーザー定義1']
-      const balloonIconUserDefined2List = ['user-defined2', '12', 'ユーザー定義2']
-      const balloonIconUserDefined3List = ['user-defined3', '13', 'ユーザー定義3']
-      const balloonIconUserDefined4List = ['user-defined4', '14', 'ユーザー定義4']
-      const balloonIconUserDefined5List = ['user-defined5', '15', 'ユーザー定義5']
+      const balloonIconUserDefined1List = ['user-defined1', '11', 'Tùy chỉnh người dùng 1']
+      const balloonIconUserDefined2List = ['user-defined2', '12', 'Tùy chỉnh người dùng 2']
+      const balloonIconUserDefined3List = ['user-defined3', '13', 'Tùy chỉnh người dùng 3']
+      const balloonIconUserDefined4List = ['user-defined4', '14', 'Tùy chỉnh người dùng 4']
+      const balloonIconUserDefined5List = ['user-defined5', '15', 'Tùy chỉnh người dùng 5']
 
       // 天気
-      const weatherNoneList = ['none', 'なし']
-      const weatherRainList = ['rain', '雨']
-      const weatherStormList = ['storm', '嵐']
-      const weatherSnowList = ['snow', '雪']
+      const weatherNoneList = ['none', 'Không']
+      const weatherRainList = ['rain', 'Mưa']
+      const weatherStormList = ['storm', 'Bão']
+      const weatherSnowList = ['snow', 'Tuyết']
 
       // ショップ
-      const merchandiseItemList = ['item', '0', 'アイテム']
-      const merchandiseWeaponList = ['weapon', '1', '武器']
-      const merchandiseArmorList = ['armor', '2', '防具']
-      const priceStandardList = ['standard', '0', '標準']
+      const merchandiseItemList = ['item', '0', 'Vật phẩm']
+      const merchandiseWeaponList = ['weapon', '1', 'Vũ khí']
+      const merchandiseArmorList = ['armor', '2', 'Giáp']
+      const priceStandardList = ['standard', '0', 'Tiêu chuẩn']
 
       // バトル
-      const actionTargetLastTargetList = ['last target', '-1', 'ラストターゲット']
-      const actionTargetRandomList = ['random', '0', 'ランダム']
-      const actionTargetIndex1List = ['index 1', '1', 'インデックス１']
-      const actionTargetIndex2List = ['index 2', '2', 'インデックス２']
-      const actionTargetIndex3List = ['index 3', '3', 'インデックス３']
-      const actionTargetIndex4List = ['index 4', '4', 'インデックス４']
-      const actionTargetIndex5List = ['index 5', '5', 'インデックス５']
-      const actionTargetIndex6List = ['index 6', '6', 'インデックス６']
-      const actionTargetIndex7List = ['index 7', '7', 'インデックス７']
-      const actionTargetIndex8List = ['index 8', '8', 'インデックス８']
+      const actionTargetLastTargetList = ['last target', '-1', 'Mục tiêu cuối']
+      const actionTargetRandomList = ['random', '0', 'Ngẫu nhiên']
+      const actionTargetIndex1List = ['index 1', '1', 'Chỉ số 1']
+      const actionTargetIndex2List = ['index 2', '2', 'Chỉ số 2']
+      const actionTargetIndex3List = ['index 3', '3', 'Chỉ số 3']
+      const actionTargetIndex4List = ['index 4', '4', 'Chỉ số 4']
+      const actionTargetIndex5List = ['index 5', '5', 'Chỉ số 5']
+      const actionTargetIndex6List = ['index 6', '6', 'Chỉ số 6']
+      const actionTargetIndex7List = ['index 7', '7', 'Chỉ số 7']
+      const actionTargetIndex8List = ['index 8', '8', 'Chỉ số 8']
 
       // チェックボックス ラジオボタン
-      const checkBoxOnList = ['true', 'on', 'オン', '1']
-      const checkBoxOffList = ['false', 'off', 'オフ', '0']
-      const checkBoxWaitList = ['wait for completion', '完了までウェイト', 'wait']
-      const checkBoxPurchaseOnlyList = ['purchase only', '購入のみ']
-      const checkBoxRepeatList = ['repeat', 'repeat movements', '動作を繰り返す']
-      const checkBoxSkipList = ['skip', 'skip if cannot move', '移動できない場合は飛ばす']
-      const checkBoxEquipmentList = ['include equipment', '装備品を含む']
-      const checkBoxInitializeList = ['initialize', '初期化']
-      const checkBoxKnockoutList = ['allow knockout', '戦闘不能を許可']
-      const checkBoxLevelUpList = ['show level up', 'レベルアップを表示']
-      const checkBoxSaveExpList = ['save exp', '経験値の保存', 'save level', 'レベルの保存']
-      const checkBoxLoopHorizontallyList = ['loophorizontally', '横方向にループする']
-      const checkBoxLoopVerticallyList = ['loopvertically', '縦方向にループする']
-      const radioButtonOnList = ['true', 'on', 'オン', '0']
-      const radioButtonOffList = ['false', 'off', 'オフ', '1']
-      const radioButtonDisableList = ['disable', '0', '禁止']
-      const radioButtonEnableList = ['enable', '1', '許可']
+      const checkBoxOnList = ['true', 'on', 'Bật', '1']
+      const checkBoxOffList = ['false', 'off', 'Tắt', '0']
+      const checkBoxWaitList = ['wait for completion', 'Chờ đến khi xong', 'wait']
+      const checkBoxPurchaseOnlyList = ['purchase only', 'Chỉ mua']
+      const checkBoxRepeatList = ['repeat', 'repeat movements', 'Lặp lại hành động']
+      const checkBoxSkipList = ['skip', 'skip if cannot move', 'Bỏ qua nếu không thể di chuyển']
+      const checkBoxEquipmentList = ['include equipment', 'Bao gồm trang bị']
+      const checkBoxInitializeList = ['initialize', 'Khởi tạo']
+      const checkBoxKnockoutList = ['allow knockout', 'Cho phép bất tỉnh']
+      const checkBoxLevelUpList = ['show level up', 'Hiển thị lên cấp']
+      const checkBoxSaveExpList = ['save exp', 'Lưu điểm kinh nghiệm', 'save level', 'Lưu cấp độ']
+      const checkBoxLoopHorizontallyList = ['loophorizontally', 'Lặp theo chiều ngang']
+      const checkBoxLoopVerticallyList = ['loopvertically', 'Lặp theo chiều dọc']
+      const radioButtonOnList = ['true', 'on', 'Bật', '0']
+      const radioButtonOffList = ['false', 'off', 'Tắt', '1']
+      const radioButtonDisableList = ['disable', '0', 'Cấm']
+      const radioButtonEnableList = ['enable', '1', 'Cho phép']
 
       // 敵キャラ
-      const enemyTargetList = ['entire troop', '敵グループ全体']
+      const enemyTargetList = ['entire troop', 'Toàn bộ nhóm kẻ địch']
 
       // アクター
-      const actorTargetList = ['entire party', 'パーティ全体']
+      const actorTargetList = ['entire party', 'Toàn bộ đội hình']
 
       // 関数
       const getIncreaseOrDecrease = (operationType) => {
@@ -7601,7 +7601,7 @@
         } else if (operationDecreaseList.includes(operationType)) {
           return 1
         } else {
-          throw new Error('Syntax error. / 文法エラーです。:' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.:' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
       const getAddOrRemove = (operationType) => {
@@ -7610,7 +7610,7 @@
         } else if (operationRemoveList.includes(operationType)) {
           return 1
         } else {
-          throw new Error('Syntax error. / 文法エラーです。:' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.:' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
       const getLearnOrForget = (operationType) => {
@@ -7619,7 +7619,7 @@
         } else if (operationForgetList.includes(operationType)) {
           return 1
         } else {
-          throw new Error('Syntax error. / 文法エラーです。:' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.:' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
 
@@ -7629,7 +7629,7 @@
         } else if (operandValue.match(variable_regexp)) {
           return { operand: 1, operandValue: Number(operandValue.match(variable_regexp)[1]) }
         } else {
-          throw new Error('Syntax error. / 文法エラーです。:' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.:' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
       const getFixedOrVariable = (operandValue) => {
@@ -7640,7 +7640,7 @@
         } else if (operandValue.match(variable_regexp)) {
           return { actor: 1, actorValue: Number(operandValue.match(variable_regexp)[1]) }
         } else {
-          throw new Error('Syntax error. / 文法エラーです。:' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.:' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
       const getEnemyOrActor = (subject) => {
@@ -7649,7 +7649,7 @@
         } else if (subject.match(actor_regexp)) {
           return { subject: 1, subjectValue: Number(subject.match(actor_regexp)[1]) }
         } else {
-          throw new Error('Syntax error. / 文法エラーです。:' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.:' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
       const getCheckBoxValue = (checkBoxValue) => {
@@ -7676,7 +7676,7 @@
         } else if (checkBoxOffList.includes(checkBoxValue)) {
           return false
         } else {
-          throw new Error('Syntax error. / 文法エラーです。:' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.:' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
       const getOnOffRadioButtonValue = (checkBoxValue) => {
@@ -7685,7 +7685,7 @@
         } else if (radioButtonOffList.includes(checkBoxValue)) {
           return 1
         } else {
-          throw new Error('Syntax error. / 文法エラーです。:' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.:' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
       const getDisableEnableRadioButtonValue = (radioButtonValue) => {
@@ -7694,7 +7694,7 @@
         } else if (radioButtonEnableList.includes(radioButtonValue)) {
           return 1
         } else {
-          throw new Error('Syntax error. / 文法エラーです。:' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.:' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
       const getLocationValue = (location) => {
@@ -7705,7 +7705,7 @@
         } else if (locationExchangeList.includes(location) || locationDesignationList.includes(location)) {
           return 2
         } else {
-          throw new Error('Syntax error. / 文法エラーです。:' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.:' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
       const getLocationEvent = (matches1, matches2, matches4) => {
@@ -7721,10 +7721,10 @@
           } else if (!isNaN(parseInt(matches2))) {
             return { locationType: 2, locationX: parseInt(matches2), locationY: 0 }
           } else {
-            throw new Error('Syntax error. / 文法エラーです。:' + text.replace(/</g, '  ').replace(/>/g, '  '))
+            throw new Error('Syntax error. / Lỗi cú pháp.:' + text.replace(/</g, '  ').replace(/>/g, '  '))
           }
         } else {
-          throw new Error('Syntax error. / 文法エラーです。:' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.:' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
       const getTroopValue = (troop) => {
@@ -7735,7 +7735,7 @@
         } else if (troopRandomEncountList.includes(troop)) {
           return { troop: 2, troopValue: 0 }
         } else {
-          throw new Error('Syntax error. / 文法エラーです。:' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.:' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
       const getDirectionValue = (direction) => {
@@ -7750,7 +7750,7 @@
         } else if (directionUpList.includes(direction)) {
           return 8
         } else {
-          throw new Error('Syntax error. / 文法エラーです。:' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.:' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
       const getFadeValue = (fade) => {
@@ -7761,7 +7761,7 @@
         } else if (fadeNoneList.includes(fade)) {
           return 2
         } else {
-          throw new Error('Syntax error. / 文法エラーです。:' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.:' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
       const getVehicleValue = (vehicle) => {
@@ -7772,7 +7772,7 @@
         } else if (vehicleAirshipList.includes(vehicle)) {
           return 2
         } else {
-          throw new Error('Syntax error. / 文法エラーです。:' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
       const getSpeedValue = (speed) => {
@@ -7789,7 +7789,7 @@
         } else if (speedX4FasterList.includes(speed)) {
           return 6
         } else {
-          throw new Error('Syntax error. / 文法エラーです。:' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
       const getFrequencyValue = (frequency) => {
@@ -7804,7 +7804,7 @@
         } else if (frequencyHighestList.includes(frequency)) {
           return 5
         } else {
-          throw new Error('Syntax error. / 文法エラーです。:' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
       const getBlendModeValue = (blendMode) => {
@@ -7817,7 +7817,7 @@
         } else if (blendModeScreenList.includes(blendMode)) {
           return 3
         } else {
-          throw new Error('Syntax error. / 文法エラーです。:' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
       const getLocationInfoTypeValue = (infoType) => {
@@ -7836,7 +7836,7 @@
         } else if (infoTypeRegionIdList.includes(infoType)) {
           return 6
         } else {
-          throw new Error('Syntax error. / 文法エラーです。:' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
       const getActorParameterValue = (actorParameter) => {
@@ -7857,7 +7857,7 @@
         } else if (actorLuckList.includes(actorParameter)) {
           return 7
         } else {
-          throw new Error('Syntax error. / 文法エラーです。:' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
       const getChangeEquipmentItemValue = (equipmentItem) => {
@@ -7866,7 +7866,7 @@
         } else if (!isNaN(parseInt(equipmentItem))) {
           return parseInt(equipmentItem)
         } else {
-          throw new Error('Syntax error. / 文法エラーです。:' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
       const getCharacterValue = (character) => {
@@ -7877,7 +7877,7 @@
         } else if (!isNaN(parseInt(character))) {
           return parseInt(character)
         } else {
-          throw new Error('Syntax error. / 文法エラーです。:' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
       const getBalloonIconValue = (balloonIcon) => {
@@ -7912,7 +7912,7 @@
         } else if (balloonIconUserDefined5List.includes(balloonIcon)) {
           return 15
         } else {
-          throw new Error('Syntax error. / 文法エラーです。:' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
       const getWeatherTypeValue = (weather) => {
@@ -7925,7 +7925,7 @@
         } else if (weatherSnowList.includes(weather)) {
           return 'snow'
         } else {
-          throw new Error('Syntax error. / 文法エラーです。:' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
       const getMerchandiseType = (merchandise) => {
@@ -7936,7 +7936,7 @@
         } else if (merchandiseArmorList.includes(merchandise)) {
           return 2
         } else {
-          throw new Error('Syntax error. / 文法エラーです。:' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
       const getPriceValue = (price) => {
@@ -7945,7 +7945,7 @@
         } else if (!isNaN(parseInt(price))) {
           return { price: 1, priceValue: parseInt(price) }
         } else {
-          throw new Error('Syntax error. / 文法エラーです。:' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
       const getActionTarget = (target) => {
@@ -7970,7 +7970,7 @@
         } else if (actionTargetIndex8List.includes(target)) {
           return 7
         } else {
-          throw new Error('Syntax error. / 文法エラーです。:' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
       const getEnemyTargetValue = (enemy) => {
@@ -7979,7 +7979,7 @@
         } else if (!isNaN(parseInt(enemy))) {
           return parseInt(enemy) - 1
         } else {
-          throw new Error('Syntax error. / 文法エラーです。:' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
       const getTargetEnemyMultipleValues = (enemy) => {
@@ -7988,7 +7988,7 @@
         } else if (!isNaN(parseInt(enemy))) {
           return { enemyValue: parseInt(enemy) - 1, isAllChecked: false }
         } else {
-          throw new Error('Syntax error. / 文法エラーです。:' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
 
@@ -8199,7 +8199,7 @@
         const regex = /(.*?)\[(\d+)]\[(\d+)]\[(\d+)]/
         const matches = params[0].match(regex)
         // 取得チェック
-        if (!matches) throw new Error('Syntax error. / 文法エラーです。:' + params[0])
+        if (!matches) throw new Error('Syntax error. / Lỗi cú pháp.' + params[0])
         const location = getLocationValue(matches[1])
         const mapId = parseInt(matches[2])
         const mapX = parseInt(matches[3])
@@ -8218,7 +8218,7 @@
         const regex = /(.*?)\[(\d+)]\[(\d+)]\[(\d+)]/
         const matches = params[1].match(regex)
         // 取得チェック
-        if (!matches) throw new Error('Syntax error. / 文法エラーです。:' + params[1])
+        if (!matches) throw new Error('Syntax error. / Lỗi cú pháp.' + params[1])
         const location = getLocationValue(matches[1])
         const mapId = parseInt(matches[2])
         const mapX = parseInt(matches[3])
@@ -8235,7 +8235,7 @@
         const regex = /(.*?)\[(.*?)](\[(\d+)])?(\[(\d+)])?/
         const matches = params[1].match(regex)
         // 取得チェック
-        if (!matches) throw new Error('Syntax error. / 文法エラーです。:' + params[1])
+        if (!matches) throw new Error('Syntax error. / Lỗi cú pháp.' + params[1])
 
         const location = getLocationValue(matches[1])
         let mapX = 0
@@ -8538,7 +8538,7 @@
           if (Number(params[3]) || Number(params[3]) === 0) {
             pan = Number(params[3])
           }
-          if (name.toUpperCase() === 'NONE' || name === 'なし') {
+          if (name.toUpperCase() === 'NONE' || name === 'Không') {
             return [getMcPlaySeEvent('', volume, pitch, pan)]
           } else {
             return [getMcPlaySeEvent(name, volume, pitch, pan)]
@@ -8613,7 +8613,7 @@
           return [getTintScreen(options)]
         } else {
           console.error(text)
-          throw new Error('Syntax error. / 文法エラーです。' + text.replace(/</g, '  ').replace(/>/g, '  '))
+          throw new Error('Syntax error. / Lỗi cú pháp.' + text.replace(/</g, '  ').replace(/>/g, '  '))
         }
       }
 
@@ -8903,7 +8903,7 @@
         const regex = /^(.*?)\[(.*?)](\[(\d+)])?/
         const matches = params[2].match(regex)
         // 取得チェック
-        if (!matches) throw new Error('Syntax error. / 文法エラーです。:' + params[2])
+        if (!matches) throw new Error('Syntax error. / Lỗi cú pháp.:' + params[2])
         const { locationType, locationX, locationY } = getLocationEvent(matches[1], matches[2], matches[4])
 
         return [getGetLocationInfo(variableId, infoType, locationType, locationX, locationY)]
@@ -9244,11 +9244,11 @@
 
     switch (Laurus.Text2Frame.ExecMode) {
       case 'IMPORT_MESSAGE_TO_EVENT':
-      case 'メッセージをイベントにインポート': {
+      case 'Nhập thông báo vào sự kiện': {
         const map_data = readJsonData(Laurus.Text2Frame.MapPath)
         if (!map_data.events[Laurus.Text2Frame.EventID]) {
           throw new Error(
-            'EventID not found. / EventIDが見つかりません。\n' + 'Event ID: ' + Laurus.Text2Frame.EventID
+            'EventID not found. / Không tìm thấy EventID.\n' + 'Event ID: ' + Laurus.Text2Frame.EventID
           )
         }
 
@@ -9266,7 +9266,7 @@
         map_data.events[Laurus.Text2Frame.EventID].pages[pageID].list = map_events
         writeData(Laurus.Text2Frame.MapPath, map_data)
         addMessage(
-          'Success / 書き出し成功！\n' +
+          'Success / Xuất thành công!\n' +
             '======> MapID: ' +
             Laurus.Text2Frame.MapID +
             ' -> EventID: ' +
@@ -9277,11 +9277,11 @@
         break
       }
       case 'IMPORT_MESSAGE_TO_CE':
-      case 'メッセージをコモンイベントにインポート': {
+      case 'Nhập thông báo vào sự kiện chung': {
         const ce_data = readJsonData(Laurus.Text2Frame.CommonEventPath)
         if (ce_data.length - 1 < Laurus.Text2Frame.CommonEventID) {
           throw new Error(
-            'Common Event not found. / コモンイベントが見つかりません。: ' + Laurus.Text2Frame.CommonEventID
+            'Common Event not found. / Không tìm thấy sự kiện chung.: ' + Laurus.Text2Frame.CommonEventID
           )
         }
 
@@ -9292,18 +9292,18 @@
         ce_events.pop()
         ce_data[Laurus.Text2Frame.CommonEventID].list = ce_events.concat(event_command_list)
         writeData(Laurus.Text2Frame.CommonEventPath, ce_data)
-        addMessage('Success / 書き出し成功！\n' + '=====> Common EventID :' + Laurus.Text2Frame.CommonEventID)
+        addMessage('Success / Xuất thành công!\n' + '=====> Common EventID :' + Laurus.Text2Frame.CommonEventID)
         break
       }
     }
     addMessage('\n')
     addMessage(
       'Please restart RPG Maker MV(Editor) WITHOUT save. \n' +
-        '**セーブせずに**プロジェクトファイルを開き直してください'
+        'Hãy mở lại tệp dự án **mà không lưu**.'
     )
     console.log(
       'Please restart RPG Maker MV(Editor) WITHOUT save. \n' +
-        '**セーブせずに**プロジェクトファイルを開き直してください'
+        'Hãy mở lại tệp dự án **mà không lưu**.'
     )
   }
 
@@ -9343,31 +9343,31 @@ if (typeof require !== 'undefined' && typeof require.main !== 'undefined' && req
         node Text2Frame.js --verbose --mode test
     DESCRIPTION
         node Text2Frame.js --verbose --mode map --text_path <text file path> --output_path <output file path> --event_id <event id> --page_id <page id> --overwrite <true|false>
-          マップへのイベント出力モードです。
-          読み込むファイル、出力マップ、上書きの有無を引数で指定します。
-          test/basic.txt を読み込み data/Map001.json に上書きするコマンド例は以下です。
+          Chế độ xuất sự kiện vào bản đồ.
+          Chỉ định bằng tham số tệp cần đọc, bản đồ xuất ra và có ghi đè hay không.
+          Ví dụ lệnh đọc test/basic.txt rồi ghi đè lên data/Map001.json như sau.
 
-          例1：$ node Text2Frame.js --mode map --text_path test/basic.txt --output_path data/Map001.json --event_id 1 --page_id 1 --overwrite true
-          例2：$ node Text2Frame.js -m map -t test/basic.txt -o data/Map001.json -e 1 -p 1 -w true
+          Ví dụ 1: $ node Text2Frame.js --mode map --text_path test/basic.txt --output_path data/Map001.json --event_id 1 --page_id 1 --overwrite true
+          Ví dụ 2: $ node Text2Frame.js -m map -t test/basic.txt -o data/Map001.json -e 1 -p 1 -w true
 
         node Text2Frame.js --verbose --mode common --text_path <text file path> --common_event_id <common event id> --overwrite <true|false>
-          コモンイベントへのイベント出力モードです。
-          読み込むファイル、出力コモンイベント、上書きの有無を引数で指定します。
-          test/basic.txt を読み込み data/CommonEvents.json に上書きするコマンド例は以下です。
+          Chế độ xuất sự kiện vào sự kiện chung.
+          Chỉ định bằng tham số tệp cần đọc, sự kiện chung xuất ra và có ghi đè hay không.
+          Ví dụ lệnh đọc test/basic.txt rồi ghi đè lên data/CommonEvents.json như sau.
 
-          例1：$ node Text2Frame.js --mode common --text_path test/basic.txt --output_path data/CommonEvents.json --common_event_id 1 --overwrite true
-          例2：$ node Text2Frame.js -m common -t test/basic.txt -o data/CommonEvents.json -c 1 -w true
+          Ví dụ 1: $ node Text2Frame.js --mode common --text_path test/basic.txt --output_path data/CommonEvents.json --common_event_id 1 --overwrite true
+          Ví dụ 2: $ node Text2Frame.js -m common -t test/basic.txt -o data/CommonEvents.json -c 1 -w true
 
         node Text2Frame.js --mode compile
-          コンパイルモードです。
-          変換したいテキストファイルをパイプで与えると、対応したイベントに変換されたJSONを、標準出力に出力します。
-          このモードでは、Map.json / CommonEvent.jsonの形式へフォーマットされず、イベントに変換したJSONのみが出力されるため、
-          Map.json/CommonEvent.json への組み込みは各自で行う必要があります。
+          Chế độ biên dịch.
+          Khi đưa tệp văn bản cần chuyển đổi qua đường ống, JSON đã được chuyển thành lệnh sự kiện tương ứng sẽ được xuất ra đầu ra chuẩn.
+          Ở chế độ này, dữ liệu không được định dạng theo kiểu Map.json / CommonEvent.json mà chỉ xuất ra JSON đã chuyển thành sự kiện,
+          nên việc gộp vào Map.json/CommonEvent.json phải tự thực hiện.
 
-          例1: $ cat test/basic.txt | node Text2Frame.js --mode compile
+          Ví dụ 1: $ cat test/basic.txt | node Text2Frame.js --mode compile
 
         node Text2Frame.js --mode test
-          テストモードです。test/basic.txtを読み込み、data/Map001.jsonに出力します。
+          Chế độ test. Đọc test/basic.txt và xuất ra data/Map001.json.
 
 `
   program.addHelpText('after', help_text)

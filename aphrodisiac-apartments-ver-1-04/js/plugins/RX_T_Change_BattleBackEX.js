@@ -206,7 +206,7 @@
             rx_t_gipc200911_pluginCommand.call(this, command, args);
             if (command === 'battleback') {
                 switch (args[0]) {
-                case '0': case 'remember': case '記憶':
+                case '0': case 'remember': case 'Ghi nhớ':
 					$gamePlayer._rx_remBattleBack1Name = $gameMap.battleback1Name();
 					$gamePlayer._rx_remBattleBack2Name = $gameMap.battleback2Name();
 				    if (BattleManager.isBattleTest()) {
@@ -214,7 +214,7 @@
 				    	$gamePlayer._rx_remBattleBack2Name = $dataSystem.battleback2Name;
 				    }
                     break;
-                case '1': case 'recovery': case '復帰':
+                case '1': case 'recovery': case 'Khôi phục':
 					$gameMap._battleback1Name = $gamePlayer._rx_remBattleBack1Name;
 					$gameMap._battleback2Name = $gamePlayer._rx_remBattleBack2Name;
 				    if (BattleManager.isBattleTest()) {

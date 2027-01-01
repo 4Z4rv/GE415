@@ -113,32 +113,32 @@
     };
 
     Game_Actor.prototype.isSealCommand = function(commandNames) {
-        const switchId = this.getSealMetaInfo([commandNames[0] + 'SealSwitch', commandNames[1] + '封印スイッチ']);
+        const switchId = this.getSealMetaInfo([commandNames[0] + 'SealSwitch', commandNames[1] + 'Công tắc phong ấn']);
         if (switchId && (switchId === true || $gameSwitches.value(switchId))) {
             return true;
         }
-        const formula = this.getSealMetaInfo([commandNames[0] + 'SealFormula', commandNames[1] + '封印計算式']);
+        const formula = this.getSealMetaInfo([commandNames[0] + 'SealFormula', commandNames[1] + 'Công thức phong ấn']);
         return formula && eval(formula);
     };
 
     Game_Actor.prototype.isSealCommandAttack = function() {
-        return this.isSealCommand(['Attack', '攻撃']);
+        return this.isSealCommand(['Attack', 'Tấn công']);
     };
 
     Game_Actor.prototype.isSealCommandGuard = function() {
-        return this.isSealCommand(['Guard', '防御']);
+        return this.isSealCommand(['Guard', 'Phòng thủ']);
     };
 
     Game_Actor.prototype.isSealCommandItem = function() {
-        return this.isSealCommand(['Item', '道具']);
+        return this.isSealCommand(['Item', 'Đồ dùng']);
     };
 
     Game_Actor.prototype.isSealCommandSkill = function() {
-        return this.isSealCommand(['Skill', 'スキル']);
+        return this.isSealCommand(['Skill', 'Kỹ năng']);
     };
 
     Game_Actor.prototype.isSealCommandSkillType = function(type) {
-        return this.isSealCommand([`SkillType${type}`, `スキルタイプ${type}`]);
+        return this.isSealCommand([`SkillType${type}`, `Loại kỹ năng${type}`]);
     };
 
     Game_Actor.prototype.findSealSkillTypes = function() {
@@ -256,7 +256,7 @@
     const _Scene_Battle_onSkillOk =Scene_Battle.prototype.onSkillOk;
     Scene_Battle.prototype.onSkillOk = function() {
         const skill = this._skillWindow.item();
-        if (PluginManagerEx.findMetaValue(skill, ['アイテムスキル', 'ItemSkill'])) {
+        if (PluginManagerEx.findMetaValue(skill, ['Kỹ năng vật phẩm', 'ItemSkill'])) {
             const action = BattleManager.inputtingAction();
             action.setSkill(skill.id);
             BattleManager.actor().setLastBattleSkill(skill);

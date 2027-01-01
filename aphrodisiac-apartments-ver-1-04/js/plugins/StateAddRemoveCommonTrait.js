@@ -91,18 +91,18 @@ Imported['StateAddRemoveCommonTrait'] = 1.03;
         }
         item._stateCommonId = item._stateCommonId || {};
         item._stateCommonId[stateId] = { add:null, remove:null };
-        if (item.meta['ステート' + stateId + '付与時コモン']) {
-            item._stateCommonId[stateId]['add'] = item.meta['ステート' + stateId + '付与時コモン'];
+        if (item.meta['Trạng thái' + stateId + 'Sự kiện chung khi gán']) {
+            item._stateCommonId[stateId]['add'] = item.meta['Trạng thái' + stateId + 'Sự kiện chung khi gán'];
         } else if (item.meta['AddState' + stateId + 'Common']){
             item._stateCommonId[stateId]['add'] = item.meta['AddState' + stateId + 'Common'];
         }
-        if (item.meta['ステート' + stateId + '解除時コモン']) {
-            item._stateCommonId[stateId]['remove'] = item.meta['ステート' + stateId + '解除時コモン'];
+        if (item.meta['Trạng thái' + stateId + 'Sự kiện chung khi giải trừ']) {
+            item._stateCommonId[stateId]['remove'] = item.meta['Trạng thái' + stateId + 'Sự kiện chung khi giải trừ'];
         } else if (item.meta['RemoveState' + stateId + 'Common']){
             item._stateCommonId[stateId]['remove'] = item.meta['RemoveState' + stateId + 'Common'];
         }
-        if (item.meta['ステート' + stateId + '自然解除時コモン']) {
-            item._stateCommonId[stateId]['autoRemove'] = item.meta['ステート' + stateId + '自然解除時コモン'];
+        if (item.meta['Trạng thái' + stateId + 'Sự kiện chung khi tự giải trừ']) {
+            item._stateCommonId[stateId]['autoRemove'] = item.meta['Trạng thái' + stateId + 'Sự kiện chung khi tự giải trừ'];
         } else if (item.meta['AutoRemoveState' + stateId + 'Common']){
             item._stateCommonId[stateId]['autoRemove'] = item.meta['AutoRemoveState' + stateId + 'Common'];
         }

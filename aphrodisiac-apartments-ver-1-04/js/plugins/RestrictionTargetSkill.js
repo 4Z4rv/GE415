@@ -199,16 +199,16 @@
     };
 
     Game_BattlerBase.prototype.canSelectTarget = function(item, user) {
-        if (getMetaValues(item, ['使用者無効', 'UserInvalid']) && user === this) {
+        if (getMetaValues(item, ['Vô hiệu người dùng', 'UserInvalid']) && user === this) {
             return false;
         }
-        var scriptValue = getMetaValues(item, ['スクリプト', 'Script']);
+        var scriptValue = getMetaValues(item, ['Script', 'Script']);
         if (scriptValue && eval(getArgString(scriptValue))) {
             return false;
         }
         this.friendsUnit().setNeedOriginalMember(true);
         var result = !this.traitObjects().some(function(data) {
-            return !!getMetaValues(data, ['無敵', 'Invincible']);
+            return !!getMetaValues(data, ['Bất tử', 'Invincible']);
         });
         this.friendsUnit().setNeedOriginalMember(false);
         return result;
@@ -218,11 +218,11 @@
         var result = Game_BattlerBase.prototype.canSelectTarget.apply(this, arguments);
         if (result) {
             var actorId = this.actorId();
-            var validId = getMetaValues(item, ['有効アクターID', 'ValidActorID']);
+            var validId = getMetaValues(item, ['ID nhân vật kích hoạt', 'ValidActorID']);
             if (validId && !getArgArrayNumber(validId).contains(actorId)) {
                 return false;
             }
-            var invalidId = getMetaValues(item, ['無効アクターID', 'InvalidActorID']);
+            var invalidId = getMetaValues(item, ['ID nhân vật vô hiệu', 'InvalidActorID']);
             if (invalidId && getArgArrayNumber(invalidId).contains(actorId)) {
                 return false;
             }
@@ -242,11 +242,11 @@
         var result = Game_BattlerBase.prototype.canSelectTarget.apply(this, arguments);
         if (result) {
             var enemyId = this.enemyId();
-            var validId = getMetaValues(item, ['有効敵キャラID', 'ValidEnemyID']);
+            var validId = getMetaValues(item, ['ID kẻ địch kích hoạt', 'ValidEnemyID']);
             if (validId && !getArgArrayNumber(validId).contains(enemyId)) {
                 return false;
             }
-            var invalidId = getMetaValues(item, ['無効敵キャラID', 'InvalidEnemyID']);
+            var invalidId = getMetaValues(item, ['ID kẻ địch vô hiệu', 'InvalidEnemyID']);
             if (invalidId && getArgArrayNumber(invalidId).contains(enemyId)) {
                 return false;
             }

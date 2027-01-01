@@ -296,10 +296,10 @@ const getParamNumber = function(paramNames, min, max) {
 };
 
 const ppcParam               = {};
-ppcParam.upperPictureId      = getParamNumber(['UpperPictureId', '上層ピクチャ番号']);
-ppcParam.lowerPictureId      = getParamNumber(['LowerPictureId', '下層ピクチャ番号']);
-ppcParam.lowerPictureZ       = getParamNumber(['LowerPictureZ', '下層ピクチャZ座標']);
-ppcParam.lowerPictureBattleZ = getParamNumber(['LowerPictureBattleZ', '戦闘下層ピクチャZ座標'], 0);
+ppcParam.upperPictureId      = getParamNumber(['UpperPictureId', 'Số hình ảnh lớp trên']);
+ppcParam.lowerPictureId      = getParamNumber(['LowerPictureId', 'Số hình ảnh lớp dưới']);
+ppcParam.lowerPictureZ       = getParamNumber(['LowerPictureZ', 'Tọa độ Z hình ảnh lớp dưới']);
+ppcParam.lowerPictureBattleZ = getParamNumber(['LowerPictureBattleZ', 'Tọa độ Z hình ảnh lớp dưới khi chiến đấu'], 0);
 
 // ----------------------------------------------------------------------------
 // ↑↑↑↑↑流用終わり↑↑↑↑↑

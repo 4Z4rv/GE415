@@ -177,10 +177,10 @@
     // パラメータの取得と整形
     //=============================================================================
     const param               = {};
-    param.upperPictureId      = getParamNumber(['UpperPictureId', '上層ピクチャ番号']);
-    param.lowerPictureId      = getParamNumber(['LowerPictureId', '下層ピクチャ番号']);
-    param.lowerPictureZ       = getParamNumber(['LowerPictureZ', '下層ピクチャZ座標']);
-    param.lowerPictureBattleZ = getParamNumber(['LowerPictureBattleZ', '戦闘下層ピクチャZ座標'], 0);
+    param.upperPictureId      = getParamNumber(['UpperPictureId', 'Số hình ảnh lớp trên']);
+    param.lowerPictureId      = getParamNumber(['LowerPictureId', 'Số hình ảnh lớp dưới']);
+    param.lowerPictureZ       = getParamNumber(['LowerPictureZ', 'Tọa độ Z hình ảnh lớp dưới']);
+    param.lowerPictureBattleZ = getParamNumber(['LowerPictureBattleZ', 'Tọa độ Z hình ảnh lớp dưới khi chiến đấu'], 0);
 
     //=============================================================================
     // Scene_Base

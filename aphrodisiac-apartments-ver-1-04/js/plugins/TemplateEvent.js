@@ -437,13 +437,13 @@ var $dataTemplateEvents = null;
     };
 
     var pluginCommandMap = new Map();
-    setPluginCommand('固有イベント呼び出し', 'execCallOriginEvent');
+    setPluginCommand('Gọi sự kiện riêng', 'execCallOriginEvent');
     setPluginCommand('_CALL_ORIGIN_EVENT', 'execCallOriginEvent');
-    setPluginCommand('マップイベント呼び出し', 'execCallMapEvent');
+    setPluginCommand('Gọi sự kiện bản đồ', 'execCallMapEvent');
     setPluginCommand('_CALL_MAP_EVENT', 'execCallMapEvent');
-    setPluginCommand('セルフ変数の操作', 'execControlSelfVariable');
+    setPluginCommand('Thao tác biến tự thân', 'execControlSelfVariable');
     setPluginCommand('_SET_SELF_VARIABLE', 'execControlSelfVariable');
-    setPluginCommand('セルフ変数の一括操作', 'execControlSelfVariableRange');
+    setPluginCommand('Thao tác hàng loạt biến tự thân', 'execControlSelfVariableRange');
     setPluginCommand('_SET_RANGE_SELF_VARIABLE', 'execControlSelfVariableRange');
 
     //=============================================================================
@@ -743,9 +743,9 @@ var $dataTemplateEvents = null;
             this._templateId = templateId;
             this._templateEvent = $dataTemplateEvents[this._templateId];
             if (!this._templateEvent) {
-                throw new Error('無効なテンプレートイベントが指定されました。 ID:' + this._templateId);
+                throw new Error('Đã chỉ định sự kiện mẫu không hợp lệ. ID:' + this._templateId);
             }
-            this._override   = param.AutoOverride || !!getMetaValues(event, ['OverRide', '上書き']);
+            this._override   = param.AutoOverride || !!getMetaValues(event, ['OverRide', 'Ghi đè']);
             if (param.IntegrateNote > 0) {
                 this.integrateNote(event, param.IntegrateNote);
             }

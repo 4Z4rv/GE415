@@ -400,7 +400,7 @@
     const _Game_Enemy_setup = Game_Enemy.prototype.setup;
     Game_Enemy.prototype.setup = function(enemyId, x, y) {
         _Game_Enemy_setup.apply(this, arguments);
-        this._videoName = PluginManagerEx.findMetaValue(this.enemy(), ['Movie', '動画']);
+        this._videoName = PluginManagerEx.findMetaValue(this.enemy(), ['Movie', 'Video']);
     };
 
     const _Game_Enemy_battlerName = Game_Enemy.prototype.battlerName;

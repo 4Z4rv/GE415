@@ -458,14 +458,14 @@
         // アイコンの消去
         delIcon(windo);
         // メモ欄からコマンドノート取得
-        let cmdNotes = totalAllMetaArray(actor, ["コマンド", "cmd"]);
+        let cmdNotes = totalAllMetaArray(actor, ["Lệnh", "cmd"]);
         // 多重職業に対応
         if (actor._additionalClassIds) {
             actor._additionalClassIds.forEach(classId => {
                 if (!classId) { return; }
                 const classObje = $dataClasses[classId];
                 if (!classObje) { return; }
-                cmdNotes = [...cmdNotes, ...metaAll(classObje.note, ["コマンド", "command"]).map(e => e.replace(/\s/g, "")).filter(e => e)];
+                cmdNotes = [...cmdNotes, ...metaAll(classObje.note, ["Lệnh", "command"]).map(e => e.replace(/\s/g, "")).filter(e => e)];
             });
         }
         // コマンドデータにセット
@@ -479,12 +479,12 @@
             let del = false;
             // シンボル取得
             let symbol = "";
-            if (type.includes("攻撃") || type.includes("attack")) { symbol = "attack"; }
-            if (type.includes("防御") || type.includes("guard")) { symbol = "guard"; }
-            if (type.includes("スキル") ||type.includes("skill")) { symbol = "skill"; }
-            if (type.includes("アイテム") || type.includes("item")) { symbol = "item"; }
-            if (type.includes("逃げる") || type.includes("escape")) { symbol = "escape"; }
-            if (type.includes("オート") || type.includes("auto")) { symbol = "auto"; }
+            if (type.includes("Tấn công") || type.includes("attack")) { symbol = "attack"; }
+            if (type.includes("Phòng thủ") || type.includes("guard")) { symbol = "guard"; }
+            if (type.includes("Kỹ năng") ||type.includes("skill")) { symbol = "skill"; }
+            if (type.includes("Vật phẩm") || type.includes("item")) { symbol = "item"; }
+            if (type.includes("Chạy trốn") || type.includes("escape")) { symbol = "escape"; }
+            if (type.includes("Tự động") || type.includes("auto")) { symbol = "auto"; }
             // シンボルがなければリターン
             if (!symbol) { return }
             // スキルタイプ/スキル個別取得
@@ -587,15 +587,15 @@
             if (text) { return text;}
         }
         if (data.symbol == "attack") {
-            const text = findHelpText(["攻撃", "attack"], data);
+            const text = findHelpText(["Tấn công", "attack"], data);
             if (text) { return text;}
         }
         if (data.symbol == "guard") {
-            const text = findHelpText(["防御", "guard"], data);
+            const text = findHelpText(["Phòng thủ", "guard"], data);
             if (text) { return text;}
         }
         if (data.symbol == "skill") {
-            const text = findHelpText([$dataSystem.skillTypes[data.id], "スキル", "skill"], data);
+            const text = findHelpText([$dataSystem.skillTypes[data.id], "Kỹ năng", "skill"], data);
             if (text) { return text;}
         }
         if (data.symbol == "skillOne") {
@@ -603,7 +603,7 @@
             if (text) { return text;}
         }
         if (data.symbol == "item") {
-            const text = findHelpText(["アイテム", "item"], data);
+            const text = findHelpText(["Vật phẩm", "item"], data);
             if (text) { return text;}
         }
         if (data.symbol == "itemOne") {
@@ -611,11 +611,11 @@
             if (text) { return text;}
         }
         if (data.symbol == "escape") {
-            const text = findHelpText(["逃げる", "escape"], data);
+            const text = findHelpText(["Chạy trốn", "escape"], data);
             if (text) { return text;}
         }
         if (data.symbol == "auto") {
-            const text = findHelpText(["オート", "auto"], data);
+            const text = findHelpText(["Tự động", "auto"], data);
             if (text) { return text;}
         }
         return "";
@@ -747,7 +747,7 @@
         const guardId = windo._actor.guardSkillId();
         const iconW = ImageManager.iconWidth;
         const iconH = ImageManager.iconHeight;
-        const isRight = keke_iconRel == "右";
+        const isRight = keke_iconRel == "Phải";
         // スキルアイコンがあったら取得
         if (symbol == "attack" && !iconIndex) { iconIndex = $dataSkills[attackId] ? $dataSkills[attackId].iconIndex : 0; }
         if (symbol == "guard" && !iconIndex) { iconIndex =  iconIndex = $dataSkills[guardId] ? $dataSkills[guardId].iconIndex : 0;; }
@@ -841,17 +841,17 @@
     //- キャンセルボタンの再配置
     function reposCancelButton(windo) {
         const scene = SceneManager._scene;
-        if (keke_cancelAutoRepos == "無効") { return; }
+        if (keke_cancelAutoRepos == "Vô hiệu") { return; }
         if (!scene._cancelButton) { return; }
         const button = scene._cancelButton;
         const pos = keke_cancelAutoRepos;
-        if (pos == "上に配置") {
+        if (pos == "Đặt lên trên") {
             button.x = windo.x;
             button.y = windo.y - button.height - 4;
-        } else if (pos == "左上に配置") {
+        } else if (pos == "Đặt lên trên trái") {
             // 左上に配置
             posLeftUp(windo, button)
-        } else if (pos == "右上に配置") {
+        } else if (pos == "Đặt lên trên phải") {
             // 右上に配置
             posRightUp(windo, button)
         }

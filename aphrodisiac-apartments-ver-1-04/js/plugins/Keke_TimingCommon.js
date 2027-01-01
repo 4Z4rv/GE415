@@ -449,7 +449,7 @@
     
     const Words = ["NewGame", "DataLoad", "TransfarPre", "TransfarAfter", "MenuOpen", "MenuClose", "BattleStartPre", "BattleStartAfter", "BattleVictoryPre",  "BattleVictoryAfter", "BattleEscapePre", "BattleEscapeAfter", "BattleLosePre", "BattleLoseAfter", "GameOver", "actorActionPre", "actorActionAfter", "enemyActionPre", "enemyActionAfter"];
     
-    const Jpns = ["ニューゲーム", "データロード", "場所移動-前", "場所移動-後", "メニュー開く", "メニュー閉じ", "バトル開始-前", "バトル開始-後", "バトル勝利-前",  "バトル勝利-後", "バトル逃走-前", "バトル逃走-後", "バトル敗北-前", "バトル敗北-後", "ゲームオーバー", "味方アクション-前", "味方アクション-後", "敵アクション-前", "敵アクション-後"];
+    const Jpns = ["Game mới", "Tải dữ liệu", "Di chuyển địa điểm - Trước", "Di chuyển địa điểm - Sau", "Mở menu", "Đóng menu", "Bắt đầu trận đấu - Trước", "Bắt đầu trận đấu - Sau", "Thắng trận - Trước",  "Thắng trận - Sau", "Chạy trốn - Trước", "Chạy trốn - Sau", "Thua trận - Trước", "Thua trận - Sau", "Game over", "Hành động đồng đội - Trước", "Hành động đồng đội - Sau", "Hành động kẻ địch - Trước", "Hành động kẻ địch - Sau"];
     
     function toWord(jpn) {
         const index = Jpns.indexOf(jpn);
@@ -501,7 +501,7 @@
     function buildTimingCommon(parameters) {
         const commons = {};
         Words.forEach(word => {
-            commons[word] = Number(parameters["コモン-"+toJpn(word)]);
+            commons[word] = Number(parameters["Chung-"+toJpn(word)]);
         });
         return commons;
     };
@@ -513,30 +513,30 @@
     //==================================================
     
     //- タイミングコモン有効/無効
-    PluginManager.registerCommand(pluginName, "タイミングコモン有効/無効", args => {
+    PluginManager.registerCommand(pluginName, "Bật/tắt sự kiện chung theo thời điểm", args => {
         Jpns.forEach(jpn => {
-            const param = args["コモン-" + jpn];
+            const param = args["Chung-" + jpn];
             if (param) { $gameMap._timingCommonInvalidsKe[toWord(jpn)] = !toBoolean(param); }
         });
     });
     
     
     //- タイミングコモン全無効
-    PluginManager.registerCommand(pluginName, "タイミングコモン全無効", args => {
+    PluginManager.registerCommand(pluginName, "Vô hiệu toàn bộ sự kiện chung theo thời điểm", args => {
         $gameMap._noTimingCommonKe = true;
     });
     
     
     //- タイミングコモン全無効解除
-    PluginManager.registerCommand(pluginName, "タイミングコモン全無効解除", args => {
+    PluginManager.registerCommand(pluginName, "Bỏ vô hiệu toàn bộ sự kiện chung theo thời điểm", args => {
         $gameMap._noTimingCommonKe = false;
     });
     
     
     //- タイミングコモン変更
-    PluginManager.registerCommand(pluginName, "タイミングコモン変更", args => {
+    PluginManager.registerCommand(pluginName, "Đổi sự kiện chung theo thời điểm", args => {
         Jpns.forEach(jpn => {
-            const param = args["コモン-" + jpn];
+            const param = args["Chung-" + jpn];
             if (param) { $gameMap._timingCommonChangesKe[toWord(jpn)] = Number(param); }
         });
     });

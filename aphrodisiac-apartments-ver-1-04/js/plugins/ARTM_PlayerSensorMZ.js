@@ -865,7 +865,7 @@
                     }
                     break;
                 default:
-                    const msbErrs = ["[CheckParam] ", "のタイプが不正です: "];
+                    const msbErrs = ["[CheckParam] ", " kiểu không hợp lệ: "];
                     throw new Error(msbErrs[0] + name + msbErrs[1]  + type);
             }
         }

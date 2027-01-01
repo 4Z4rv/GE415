@@ -419,12 +419,12 @@
 
     checkExistPlugin(
         Torigoya.FrameTween,
-        '「通知メッセージプラグイン」より上に「[鳥小屋.txt ベースプラグイン] Tweenアニメーション」が導入されていません。',
+        '"[鳥小屋.txt Base Plugin] Tween Animation" chưa được cài đặt phía trên "Plugin thông báo".',
     );
     checkPluginVersion(
         Torigoya.FrameTween.parameter.version,
         '2.1.0',
-        '「[鳥小屋.txt ベースプラグイン] Tweenアニメーション」のバージョンが古いです。アップデートをしてください。',
+        'Phiên bản của "[鳥小屋.txt Base Plugin] Tween Animation" đã cũ. Hãy cập nhật.',
     );
 
     Torigoya.NotifyMessage = {

@@ -352,7 +352,7 @@
     const _Game_BattlerBase_maxTp = Game_BattlerBase.prototype.maxTp;
     Game_BattlerBase.prototype.maxTp = function() {
         let val = keke_maxTp;
-        const metas = totalAllMetaArray(this, ["最大TP", "maxTp"]);
+        const metas = totalAllMetaArray(this, ["TP tối đa", "maxTp"]);
         val = metas.length ? arrayMax(metas) : val;
         if (val) {
             return Number(val);
@@ -368,7 +368,7 @@
         initMp(this);
         // 初期TP
         let val = keke_initTp;
-        const metas = totalAllMetaArray(this, ["初期TP", "initTp"]);
+        const metas = totalAllMetaArray(this, ["TP ban đầu", "initTp"]);
         val = metas.length ? arrayMax(metas) : val;
         if (val) {
             // 二点間ランダム
@@ -415,7 +415,7 @@
     Game_Battler.prototype.chargeTpByDamage = function(dr) {
         // カスタム
         if (keke_damageTpCustom) {
-            let metas = totalAllMetaArray(this, ["ダメージTPカスタム", "damageTpCustom"]);
+            let metas = totalAllMetaArray(this, ["Tùy chỉnh TP sát thương", "damageTpCustom"]);
             const text = metas.length ? metas[metas.length - 1] : keke_damageTpCustom;
             const a = BattleManager._subject;
             const b = this;
@@ -426,14 +426,14 @@
             return result;
         }
         // 固定値
-        let metas = totalAllMetaArray(this, ["ダメージTP固定", "damageTpFix"]);
+        let metas = totalAllMetaArray(this, ["Cố định TP sát thương", "damageTpFix"]);
         const fix = metas.length ? arrayMax(metas) : keke_damageTpFix;
         if (fix) {
             this.gainSilentTp(Number(fix) * this.tcr);
             return;
         }
         // 最低値
-        metas = totalAllMetaArray(this, ["ダメージTP最低", "damageTpMin"]);
+        metas = totalAllMetaArray(this, ["TP sát thương tối thiểu", "damageTpMin"]);
         const min = metas.length ? arrayMax(metas) : keke_damageTpMin;
         if (min) {
             const result = Math.floor(50 * dr * this.tcr);
@@ -569,7 +569,7 @@
     function initMp(battler) {
         if (!keke_initMp) { return; }
         let val = keke_initMp;
-        const metas = totalAllMetaArray(battler, ["初期MP", "initMp"]);
+        const metas = totalAllMetaArray(battler, ["MP ban đầu", "initMp"]);
         val = metas.length ? arrayMax(metas) : val;
         if (val) {
             // 二点間ランダム

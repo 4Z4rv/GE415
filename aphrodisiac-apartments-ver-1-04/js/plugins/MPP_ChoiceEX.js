@@ -677,7 +677,7 @@
             );
             return !!eval(realCondition);
         } catch (e) {
-            console.log('条件エラー \n ' + condition);
+            console.log('Lỗi điều kiện \n ' + condition);
             return true;
         }
     };
@@ -773,10 +773,10 @@
         ChoiceInMessage: { name: 'choiceInMessage', keys: [] }
     };
     Object.assign(_mzCommands, {
-        '選択肢位置設定': _mzCommands.ChoicePos,
-        'カーソル位置設定': _mzCommands.ChoiceVariableId,
-        '選択肢サイズ設定': _mzCommands.ChoiceRect,
-        'メッセージ内表示': _mzCommands.ChoiceInMessage
+        'Cài đặt vị trí lựa chọn': _mzCommands.ChoicePos,
+        'Cài đặt vị trí con trỏ': _mzCommands.ChoiceVariableId,
+        'Cài đặt kích thước lựa chọn': _mzCommands.ChoiceRect,
+        'Hiển thị trong thông báo': _mzCommands.ChoiceInMessage
     });
 
     const _Game_Interpreter_pluginCommand = Game_Interpreter.prototype.pluginCommand;
